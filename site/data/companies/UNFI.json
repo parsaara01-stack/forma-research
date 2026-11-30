@@ -1,11 +1,11 @@
 {
   "ticker": "UNFI",
   "source_ticker": "UNFI",
-  "name": "UNITED NATURAL FOODS INC",
+  "name": "UNITED NATURAL FOODS",
   "group": "Consumer Staples",
   "weight_percent": 0.11,
-  "holding_price": 50.61,
-  "price_date": "2026-11-25",
+  "holding_price": 51.28,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

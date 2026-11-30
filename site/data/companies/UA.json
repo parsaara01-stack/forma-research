@@ -1,11 +1,11 @@
 {
   "ticker": "UA",
   "source_ticker": "UA",
-  "name": "UNDER ARMOUR INC CLASS C",
+  "name": "UNDER ARMOUR CLASS C",
   "group": "Consumer Discretionary",
   "weight_percent": 0.03,
-  "holding_price": 4.66,
-  "price_date": "2026-11-25",
+  "holding_price": 4.68,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

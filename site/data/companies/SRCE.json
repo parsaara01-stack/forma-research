@@ -4,8 +4,8 @@
   "name": "1ST SOURCE",
   "group": "Financials",
   "weight_percent": 0.06,
-  "holding_price": 86.75,
-  "price_date": "2026-11-25",
+  "holding_price": 87.01,
+  "price_date": "2026-11-27",
   "exchange": "NASDAQ",
   "facts": {
     "total_assets": {

@@ -3,9 +3,9 @@
   "source_ticker": "TFIN",
   "name": "TRIUMPH FINANCIAL",
   "group": "Financials",
-  "weight_percent": 0.05,
-  "holding_price": 55.57,
-  "price_date": "2026-11-25",
+  "weight_percent": 0.04,
+  "holding_price": 55.98,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "net_income": {

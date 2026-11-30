@@ -1,11 +1,11 @@
 {
   "ticker": "BGS",
   "source_ticker": "BGS",
-  "name": "B AND G FOODS INC",
+  "name": "B AND G FOODS",
   "group": "Consumer Staples",
   "weight_percent": 0.01,
-  "holding_price": 3.86,
-  "price_date": "2026-11-25",
+  "holding_price": 3.84,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

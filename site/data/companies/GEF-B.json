@@ -1,11 +1,11 @@
 {
   "ticker": "GEF-B",
   "source_ticker": "GEF B",
-  "name": "GREIF INC CLASS B",
+  "name": "GREIF CLASS B",
   "group": "Materials",
   "weight_percent": 0.02,
-  "holding_price": 95.4,
-  "price_date": "2026-11-25",
+  "holding_price": 97.29,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

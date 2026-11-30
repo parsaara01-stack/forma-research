@@ -1,11 +1,11 @@
 {
   "ticker": "GPI",
   "source_ticker": "GPI",
-  "name": "GROUP AUTOMOTIVE INC",
+  "name": "GROUP AUTOMOTIVE",
   "group": "Consumer Discretionary",
   "weight_percent": 0.11,
-  "holding_price": 260.34,
-  "price_date": "2026-11-25",
+  "holding_price": 265.86,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

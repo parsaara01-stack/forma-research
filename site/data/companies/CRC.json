@@ -4,8 +4,8 @@
   "name": "CALIFORNIA RESOURCES",
   "group": "Energy",
   "weight_percent": 0.12,
-  "holding_price": 44.66,
-  "price_date": "2026-11-25",
+  "holding_price": 44.96,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

@@ -1,11 +1,11 @@
 {
   "ticker": "OPCH",
   "source_ticker": "OPCH",
-  "name": "OPTION CARE HEALTH INC",
+  "name": "OPTION CARE HEALTH",
   "group": "Health Care",
-  "weight_percent": 0.18,
-  "holding_price": 31.64,
-  "price_date": "2026-11-25",
+  "weight_percent": 0.17,
+  "holding_price": 31.68,
+  "price_date": "2026-11-27",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

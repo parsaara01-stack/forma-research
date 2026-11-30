@@ -1,11 +1,11 @@
 {
   "ticker": "CWT",
   "source_ticker": "CWT",
-  "name": "CALIFORNIA WATER SERVICE GROUP S",
+  "name": "WATERMARK UTILITIES",
   "group": "Utilities",
   "weight_percent": 0.11,
-  "holding_price": 50.45,
-  "price_date": "2026-11-25",
+  "holding_price": 50.52,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

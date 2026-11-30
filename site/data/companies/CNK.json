@@ -1,11 +1,11 @@
 {
   "ticker": "CNK",
   "source_ticker": "CNK",
-  "name": "CINEMARK HOLDINGS INC",
+  "name": "CINEMARK HOLDINGS",
   "group": "Communication",
-  "weight_percent": 0.15,
-  "holding_price": 39.41,
-  "price_date": "2026-11-25",
+  "weight_percent": 0.14,
+  "holding_price": 39.1,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

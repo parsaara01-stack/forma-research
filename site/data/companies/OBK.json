@@ -3,9 +3,9 @@
   "source_ticker": "OBK",
   "name": "ORIGIN BANCORP INC",
   "group": "Financials",
-  "weight_percent": 0.06,
-  "holding_price": 51.5,
-  "price_date": "2026-11-25",
+  "weight_percent": 0.05,
+  "holding_price": 51.93,
+  "price_date": "2026-11-27",
   "exchange": "TXE",
   "facts": {
     "net_income": {

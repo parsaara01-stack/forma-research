@@ -1,11 +1,11 @@
 {
   "ticker": "FET",
   "source_ticker": "FET",
-  "name": "FORUM ENERGY TECHNOLOGIES INC",
+  "name": "FORUM ENERGY TECHNOLOGIES",
   "group": "Energy",
   "weight_percent": 0.03,
-  "holding_price": 74.09,
-  "price_date": "2026-11-25",
+  "holding_price": 77.03,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

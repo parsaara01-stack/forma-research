@@ -3,9 +3,9 @@
   "source_ticker": "ALXO",
   "name": "ALX ONCOLOGY HOLDINGS INC",
   "group": "Health Care",
-  "weight_percent": 0.01,
-  "holding_price": 1.53,
-  "price_date": "2026-11-25",
+  "weight_percent": 0.0,
+  "holding_price": 1.42,
+  "price_date": "2026-11-27",
   "exchange": "NASDAQ",
   "facts": {
     "operating_income": {

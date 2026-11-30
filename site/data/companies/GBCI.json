@@ -3,9 +3,9 @@
   "source_ticker": "GBCI",
   "name": "GLACIER BANCORP INC",
   "group": "Financials",
-  "weight_percent": 0.22,
-  "holding_price": 46.28,
-  "price_date": "2026-11-25",
+  "weight_percent": 0.21,
+  "holding_price": 46.25,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

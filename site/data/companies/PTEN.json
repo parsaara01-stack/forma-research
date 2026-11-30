@@ -1,11 +1,11 @@
 {
   "ticker": "PTEN",
   "source_ticker": "PTEN",
-  "name": "PATTERSON UTI ENERGY INC",
+  "name": "PATTERSON UTI ENERGY",
   "group": "Energy",
   "weight_percent": 0.13,
-  "holding_price": 9.99,
-  "price_date": "2026-11-25",
+  "holding_price": 10.36,
+  "price_date": "2026-11-27",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

@@ -1,11 +1,11 @@
 {
   "ticker": "UAA",
   "source_ticker": "UAA",
-  "name": "UNDER ARMOUR INC CLASS A",
+  "name": "UNDER ARMOUR CLASS A",
   "group": "Consumer Discretionary",
   "weight_percent": 0.03,
-  "holding_price": 4.84,
-  "price_date": "2026-11-25",
+  "holding_price": 4.86,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

@@ -1,11 +1,11 @@
 {
   "ticker": "SXC",
   "source_ticker": "SXC",
-  "name": "SUNCOKE ENERGY INC",
+  "name": "SUNCOKE ENERGY",
   "group": "Materials",
   "weight_percent": 0.03,
-  "holding_price": 9.89,
-  "price_date": "2026-11-25",
+  "holding_price": 10.29,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

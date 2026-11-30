@@ -1,11 +1,11 @@
 {
   "ticker": "APOG",
   "source_ticker": "APOG",
-  "name": "APOGEE ENTERPRISES INC",
+  "name": "APOGEE ENTERPRISES",
   "group": "Industrials",
   "weight_percent": 0.04,
-  "holding_price": 47.46,
-  "price_date": "2026-11-25",
+  "holding_price": 48.26,
+  "price_date": "2026-11-27",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

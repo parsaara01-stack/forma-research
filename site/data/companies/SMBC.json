@@ -3,9 +3,9 @@
   "source_ticker": "SMBC",
   "name": "SOUTHERN MISSOURI BANCORP INC",
   "group": "Financials",
-  "weight_percent": 0.03,
-  "holding_price": 67.24,
-  "price_date": "2026-11-25",
+  "weight_percent": 0.02,
+  "holding_price": 67.91,
+  "price_date": "2026-11-27",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

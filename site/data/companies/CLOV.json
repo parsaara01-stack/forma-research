@@ -3,9 +3,9 @@
   "source_ticker": "CLOV",
   "name": "CLOVER HEALTH INVESTMENTS CLASS A",
   "group": "Health Care",
-  "weight_percent": 0.06,
-  "holding_price": 3.76,
-  "price_date": "2026-11-25",
+  "weight_percent": 0.05,
+  "holding_price": 3.73,
+  "price_date": "2026-11-27",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

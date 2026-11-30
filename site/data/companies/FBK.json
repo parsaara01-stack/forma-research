@@ -4,8 +4,8 @@
   "name": "FB FINANCIAL",
   "group": "Financials",
   "weight_percent": 0.09,
-  "holding_price": 52.52,
-  "price_date": "2026-11-25",
+  "holding_price": 52.82,
+  "price_date": "2026-11-27",
   "exchange": "NYSE",
   "facts": {
     "net_income": {

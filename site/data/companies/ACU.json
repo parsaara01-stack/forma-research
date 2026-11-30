@@ -4,8 +4,8 @@
   "name": "ACME UNITED CORP",
   "group": "Health Care",
   "weight_percent": 0.01,
-  "holding_price": 66.55,
-  "price_date": "2026-11-25",
+  "holding_price": 67.0,
+  "price_date": "2026-11-27",
   "exchange": "Nyse Mkt Llc",
   "facts": {
     "revenue": {
