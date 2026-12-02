@@ -3,9 +3,9 @@
   "source_ticker": "QUBT",
   "name": "QUANTUM COMPUTING",
   "group": "Information Technology",
-  "weight_percent": 0.03,
-  "holding_price": 4.83,
-  "price_date": "2026-11-27",
+  "weight_percent": 0.04,
+  "holding_price": 5.07,
+  "price_date": "2026-11-30",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

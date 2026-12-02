@@ -3,9 +3,9 @@
   "source_ticker": "SKYW",
   "name": "SKYWEST",
   "group": "Industrials",
-  "weight_percent": 0.12,
-  "holding_price": 84.37,
-  "price_date": "2026-11-27",
+  "weight_percent": 0.11,
+  "holding_price": 81.77,
+  "price_date": "2026-11-30",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

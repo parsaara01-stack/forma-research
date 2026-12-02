@@ -3,9 +3,9 @@
   "source_ticker": "SRCE",
   "name": "1ST SOURCE",
   "group": "Financials",
-  "weight_percent": 0.06,
-  "holding_price": 87.01,
-  "price_date": "2026-11-27",
+  "weight_percent": 0.05,
+  "holding_price": 85.84,
+  "price_date": "2026-11-30",
   "exchange": "NASDAQ",
   "facts": {
     "total_assets": {

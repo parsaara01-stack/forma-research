@@ -4,8 +4,8 @@
   "name": "NEW JERSEY RESOURCES CORP",
   "group": "Utilities",
   "weight_percent": 0.2,
-  "holding_price": 56.38,
-  "price_date": "2026-11-27",
+  "holding_price": 55.0,
+  "price_date": "2026-11-30",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

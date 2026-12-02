@@ -3,9 +3,9 @@
   "source_ticker": "TTAN",
   "name": "SERVICETITAN CLASS A",
   "group": "Information Technology",
-  "weight_percent": 0.17,
-  "holding_price": 78.42,
-  "price_date": "2026-11-27",
+  "weight_percent": 0.15,
+  "holding_price": 73.04,
+  "price_date": "2026-11-30",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

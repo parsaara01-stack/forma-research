@@ -3,9 +3,9 @@
   "source_ticker": "MBIN",
   "name": "MERCHANTS BANCORP",
   "group": "Financials",
-  "weight_percent": 0.05,
-  "holding_price": 50.1,
-  "price_date": "2026-11-27",
+  "weight_percent": 0.04,
+  "holding_price": 46.81,
+  "price_date": "2026-11-30",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

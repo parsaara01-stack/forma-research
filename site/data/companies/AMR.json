@@ -3,9 +3,9 @@
   "source_ticker": "AMR",
   "name": "ALPHA METALLURGICAL RESOURCE",
   "group": "Materials",
-  "weight_percent": 0.05,
-  "holding_price": 146.79,
-  "price_date": "2026-11-27",
+  "weight_percent": 0.06,
+  "holding_price": 148.63,
+  "price_date": "2026-11-30",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

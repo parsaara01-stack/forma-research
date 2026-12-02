@@ -3,9 +3,9 @@
   "source_ticker": "ITIC",
   "name": "INVESTORS TITLE",
   "group": "Financials",
-  "weight_percent": 0.02,
-  "holding_price": 276.0,
-  "price_date": "2026-11-27",
+  "weight_percent": 0.01,
+  "holding_price": 264.03,
+  "price_date": "2026-11-30",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

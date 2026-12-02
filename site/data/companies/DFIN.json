@@ -3,9 +3,9 @@
   "source_ticker": "DFIN",
   "name": "DONNELLEY FINANCIAL SOLUTIONS",
   "group": "Financials",
-  "weight_percent": 0.06,
-  "holding_price": 65.83,
-  "price_date": "2026-11-27",
+  "weight_percent": 0.05,
+  "holding_price": 65.01,
+  "price_date": "2026-11-30",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
