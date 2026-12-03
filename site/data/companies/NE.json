@@ -4,8 +4,8 @@
   "name": "NOBLE CORPORATION PLC",
   "group": "Energy",
   "weight_percent": 0.18,
-  "holding_price": 39.86,
-  "price_date": "2026-11-30",
+  "holding_price": 39.9,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

@@ -4,8 +4,8 @@
   "name": "FUTUREFUEL CORP",
   "group": "Energy",
   "weight_percent": 0.0,
-  "holding_price": 2.75,
-  "price_date": "2026-11-30",
+  "holding_price": 2.7,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

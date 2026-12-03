@@ -4,8 +4,8 @@
   "name": "OPPFI INC CLASS A",
   "group": "Financials",
   "weight_percent": 0.01,
-  "holding_price": 6.09,
-  "price_date": "2026-11-30",
+  "holding_price": 6.1,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "operating_income": {

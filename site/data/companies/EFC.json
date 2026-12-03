@@ -4,8 +4,8 @@
   "name": "ELLINGTON FINANCIAL",
   "group": "Financials",
   "weight_percent": 0.05,
-  "holding_price": 11.22,
-  "price_date": "2026-11-30",
+  "holding_price": 11.23,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "net_income": {

@@ -3,9 +3,9 @@
   "source_ticker": "ZIP",
   "name": "ZIPRECRUITER INC CLASS A",
   "group": "Communication",
-  "weight_percent": 0.02,
-  "holding_price": 6.75,
-  "price_date": "2026-11-30",
+  "weight_percent": 0.01,
+  "holding_price": 6.4,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

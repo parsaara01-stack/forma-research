@@ -3,9 +3,9 @@
   "source_ticker": "FLR",
   "name": "FLUOR CORP",
   "group": "Industrials",
-  "weight_percent": 0.23,
-  "holding_price": 47.64,
-  "price_date": "2026-11-30",
+  "weight_percent": 0.24,
+  "holding_price": 49.99,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

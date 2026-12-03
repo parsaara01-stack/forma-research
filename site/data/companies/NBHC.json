@@ -4,8 +4,8 @@
   "name": "NATIONAL BANK HOLDINGS CORP CLASS",
   "group": "Financials",
   "weight_percent": 0.06,
-  "holding_price": 36.1,
-  "price_date": "2026-11-30",
+  "holding_price": 35.23,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

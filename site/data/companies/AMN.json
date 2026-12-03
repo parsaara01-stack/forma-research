@@ -3,9 +3,9 @@
   "source_ticker": "AMN",
   "name": "AMN HEALTHCARE",
   "group": "Health Care",
-  "weight_percent": 0.05,
-  "holding_price": 35.03,
-  "price_date": "2026-11-30",
+  "weight_percent": 0.04,
+  "holding_price": 31.87,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

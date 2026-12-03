@@ -4,8 +4,8 @@
   "name": "ACCELERANT HOLDINGS CLASS A",
   "group": "Financials",
   "weight_percent": 0.04,
-  "holding_price": 19.92,
-  "price_date": "2026-11-30",
+  "holding_price": 19.9,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

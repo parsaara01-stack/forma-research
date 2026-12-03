@@ -3,9 +3,9 @@
   "source_ticker": "LNN",
   "name": "LINDSAY",
   "group": "Industrials",
-  "weight_percent": 0.04,
-  "holding_price": 100.49,
-  "price_date": "2026-11-30",
+  "weight_percent": 0.03,
+  "holding_price": 100.72,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

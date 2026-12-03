@@ -4,8 +4,8 @@
   "name": "ESSENT GROUP",
   "group": "Financials",
   "weight_percent": 0.2,
-  "holding_price": 64.44,
-  "price_date": "2026-11-30",
+  "holding_price": 64.03,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

@@ -4,8 +4,8 @@
   "name": "LOANDEPOT CLASS A",
   "group": "Financials",
   "weight_percent": 0.0,
-  "holding_price": 0.48,
-  "price_date": "2026-11-30",
+  "holding_price": 0.46,
+  "price_date": "2026-12-01",
   "exchange": "NYSE",
   "facts": {
     "net_income": {

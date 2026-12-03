@@ -3,9 +3,9 @@
   "source_ticker": "TXCP",
   "name": "TEXAS CAPITAL BANCSHARES",
   "group": "Financials",
-  "weight_percent": 0.15,
-  "holding_price": 95.49,
-  "price_date": "2026-11-30",
+  "weight_percent": 0.14,
+  "holding_price": 94.12,
+  "price_date": "2026-12-01",
   "exchange": "TXE",
   "facts": {
     "net_income": {
