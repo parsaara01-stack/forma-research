@@ -4,8 +4,8 @@
   "name": "HIMS HERS HEALTH CLASS A",
   "group": "Health Care",
   "weight_percent": 0.11,
-  "holding_price": 15.51,
-  "price_date": "2026-12-01",
+  "holding_price": 15.16,
+  "price_date": "2026-12-02",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001773751.json",
     "sha256": "bb5129b3aaec013e586ab0b39847ee79662a0cc446855be9e0bb81166ce21e39",
-    "retrieved_at": "2026-11-27T17:34:35.306349+00:00",
+    "retrieved_at": "2026-12-04T16:09:38.498176+00:00",
     "raw_path": "data/raw/bb5129b3aaec013e586ab0b39847ee79662a0cc446855be9e0bb81166ce21e39.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/0001773751-26-000022-index.html",

@@ -3,12 +3,12 @@
   "source_ticker": "ALMR",
   "name": "ALAMAR BIOSCIENCES INC",
   "group": "Health Care",
-  "weight_percent": 0.01,
-  "holding_price": 30.47,
-  "price_date": "2026-12-01",
+  "weight_percent": 0.02,
+  "holding_price": 33.17,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-11-27"
+  "refresh_error": "No supported annual facts by 2026-12-04"
 }

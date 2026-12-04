@@ -4,8 +4,8 @@
   "name": "FORTREA HOLDINGS INC",
   "group": "Health Care",
   "weight_percent": 0.07,
-  "holding_price": 21.04,
-  "price_date": "2026-12-01",
+  "holding_price": 22.23,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -295,11 +295,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001965040.json",
     "sha256": "30c3eafbbfae9fc193784d91f2731566c7152f95a2fdfc21c9b7ce198728f4bb",
-    "retrieved_at": "2026-11-27T17:35:29.594832+00:00",
+    "retrieved_at": "2026-12-04T16:10:27.033002+00:00",
     "raw_path": "data/raw/30c3eafbbfae9fc193784d91f2731566c7152f95a2fdfc21c9b7ce198728f4bb.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1965040/000162828026012244/0001628280-26-012244-index.html",

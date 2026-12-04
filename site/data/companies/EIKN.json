@@ -4,11 +4,11 @@
   "name": "EIKON THERAPEUTICS",
   "group": "Health Care",
   "weight_percent": 0.01,
-  "holding_price": 5.63,
-  "price_date": "2026-12-01",
+  "holding_price": 6.06,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-11-27"
+  "refresh_error": "No supported annual facts by 2026-12-04"
 }

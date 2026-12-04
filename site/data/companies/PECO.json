@@ -4,8 +4,8 @@
   "name": "PHILLIPS EDISON AND COMPANY",
   "group": "Real Estate",
   "weight_percent": 0.18,
-  "holding_price": 39.92,
-  "price_date": "2026-12-01",
+  "holding_price": 39.97,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -247,11 +247,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001476204.json",
     "sha256": "31bdb95c5b84658579c90e96c9dd8e724635b8cb0f9ece015997cc15943320e4",
-    "retrieved_at": "2026-11-27T17:33:43.948767+00:00",
+    "retrieved_at": "2026-12-04T16:08:51.176764+00:00",
     "raw_path": "data/raw/31bdb95c5b84658579c90e96c9dd8e724635b8cb0f9ece015997cc15943320e4.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1476204/000147620426000005/0001476204-26-000005-index.html",

@@ -4,8 +4,8 @@
   "name": "CAPITAL BANCORP INC",
   "group": "Financials",
   "weight_percent": 0.02,
-  "holding_price": 40.2,
-  "price_date": "2026-12-01",
+  "holding_price": 39.99,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -151,11 +151,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001419536.json",
     "sha256": "451e37ac54966f532cbee905d428dfa53e6827159ee10e98542812d2fb506cfb",
-    "retrieved_at": "2026-11-27T17:40:01.036390+00:00",
+    "retrieved_at": "2026-12-04T16:13:39.694949+00:00",
     "raw_path": "data/raw/451e37ac54966f532cbee905d428dfa53e6827159ee10e98542812d2fb506cfb.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000073/0001419536-26-000073-index.html",

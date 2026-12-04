@@ -4,8 +4,8 @@
   "name": "COMMUNITY BANCORP VT",
   "group": "Financials",
   "weight_percent": 0.01,
-  "holding_price": 48.03,
-  "price_date": "2026-12-01",
+  "holding_price": 48.34,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -151,11 +151,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000718413.json",
     "sha256": "0a1eecf3706d92acf5b5ebc536540f19cfa7bbf209d4e8c9793dda80b3968f47",
-    "retrieved_at": "2026-11-27T17:41:34.388561+00:00",
+    "retrieved_at": "2026-12-04T16:15:00.714066+00:00",
     "raw_path": "data/raw/0a1eecf3706d92acf5b5ebc536540f19cfa7bbf209d4e8c9793dda80b3968f47.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426002870/0001654954-26-002870-index.html",

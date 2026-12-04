@@ -4,8 +4,8 @@
   "name": "RED CAT HOLDINGS INC",
   "group": "Industrials",
   "weight_percent": 0.01,
-  "holding_price": 2.52,
-  "price_date": "2026-12-01",
+  "holding_price": 2.46,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000748268.json",
     "sha256": "cb42c5b9f80de2b1d2d6e3856d8c3b6dfcf1af13e2fc8a6ce42dafc4d5e59652",
-    "retrieved_at": "2026-11-27T17:41:28.928252+00:00",
+    "retrieved_at": "2026-12-04T16:14:14.499759+00:00",
     "raw_path": "data/raw/cb42c5b9f80de2b1d2d6e3856d8c3b6dfcf1af13e2fc8a6ce42dafc4d5e59652.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/748268/000162828026019861/0001628280-26-019861-index.html",

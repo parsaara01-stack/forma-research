@@ -5,7 +5,7 @@
   "group": "Health Care",
   "weight_percent": 0.01,
   "holding_price": 1.71,
-  "price_date": "2026-12-01",
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "operating_income": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001750149.json",
     "sha256": "8415d1abfe43856d2fb787c615968c522e57bf25a668e6dc6dae112c0b4e518c",
-    "retrieved_at": "2026-11-27T17:41:37.375416+00:00",
+    "retrieved_at": "2026-12-04T16:15:02.093801+00:00",
     "raw_path": "data/raw/8415d1abfe43856d2fb787c615968c522e57bf25a668e6dc6dae112c0b4e518c.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526126371/0001193125-26-126371-index.html",

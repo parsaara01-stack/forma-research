@@ -1,0 +1,493 @@
+{
+  "ticker": "TEM",
+  "source_ticker": "TEM",
+  "name": "TEMPUS AI CLASS A",
+  "group": "Health Care",
+  "weight_percent": 0.02,
+  "holding_price": 63.14,
+  "price_date": "2026-12-02",
+  "exchange": "NASDAQ",
+  "facts": {
+    "revenue": {
+      "value": 1271789000,
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "operating_income": {
+      "value": -252872000,
+      "tag": "OperatingIncomeLoss",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "net_income": {
+      "value": -245028000,
+      "tag": "NetIncomeLoss",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "operating_cash_flow": {
+      "value": -218090000,
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "capex": {
+      "value": 21049000,
+      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "total_assets": {
+      "value": 2274838000,
+      "tag": "Assets",
+      "start": null,
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "total_liabilities": {
+      "value": 1783512000,
+      "tag": "Liabilities",
+      "start": null,
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "equity": {
+      "value": 491326000,
+      "tag": "StockholdersEquity",
+      "start": null,
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "cash": {
+      "value": 604787000,
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "start": null,
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "share_based_compensation": {
+      "value": 124747000,
+      "tag": "ShareBasedCompensation",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "current_assets": {
+      "value": 1167175000,
+      "tag": "AssetsCurrent",
+      "start": null,
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "current_liabilities": {
+      "value": 372388000,
+      "tag": "LiabilitiesCurrent",
+      "start": null,
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "USD"
+    },
+    "diluted_shares": {
+      "value": 174264,
+      "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "filed": "2026-02-24",
+      "accession": "0001193125-26-066961",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+      "source": "SEC CompanyFacts US-GAAP",
+      "form": "10-K",
+      "unit": "shares"
+    }
+  },
+  "metrics": {
+    "operating_margin": -0.1988317244448568,
+    "free_cash_flow": -239139000.0,
+    "free_cash_flow_margin": -0.18803354959038016,
+    "capex_intensity": 0.01655070141352064,
+    "cfo_to_positive_net_income": null,
+    "total_debt": null,
+    "debt_to_assets": null,
+    "net_debt": null,
+    "interest_coverage": null,
+    "share_based_compensation_to_revenue": 0.09808781173606629,
+    "current_ratio": 3.134298097683062,
+    "cash_runway_years": 2.773107432711266,
+    "near_term_maturity_to_cash": null
+  },
+  "observation_status": "sec-xbrl-unreviewed",
+  "cik": 1717115,
+  "fiscal_year": "2025",
+  "fiscal_end": "2025-12-31",
+  "capital_profile": {
+    "sector_protocol": "nonfinancial accounting proxies",
+    "maturities": {
+      "years_1_to_5": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "thereafter": null,
+      "status": "not-available",
+      "definition": "Long-term debt principal buckets relative to fiscal end; coverage is not a complete instrument schedule."
+    },
+    "financing_cost": {
+      "marginal_cost": null,
+      "weighted_average_cost_of_capital": null,
+      "status": "not-estimated; requires market prices and instrument terms"
+    },
+    "review_required": [
+      "Debt-note reconciliation and total coverage",
+      "Floating-rate share and reset dates",
+      "Leases, collateral, revolvers and covenants",
+      "Convertibles and contingent dilution",
+      "Maintenance versus expansion capex"
+    ]
+  },
+  "observation_cutoff": "2026-12-04",
+  "source_document": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001717115.json",
+    "sha256": "b1f695cf0e72c9b266c49740409d2f49a3d33138ad49bb114c6da63cb161bd63",
+    "retrieved_at": "2026-12-04T16:12:50.101524+00:00",
+    "raw_path": "data/raw/b1f695cf0e72c9b266c49740409d2f49a3d33138ad49bb114c6da63cb161bd63.json.gz"
+  },
+  "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+  "earnings": {
+    "annual_history": [
+      {
+        "end": "2025-12-31",
+        "filed": "2026-02-24",
+        "accession": "0001193125-26-066961",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+        "eps": {
+          "value": -1.41,
+          "tag": "EarningsPerShareDiluted",
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0001193125-26-066961",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD/shares"
+        },
+        "revenue": {
+          "value": 1271789000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0001193125-26-066961",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        },
+        "net_income": {
+          "value": -245028000,
+          "tag": "NetIncomeLoss",
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0001193125-26-066961",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        },
+        "diluted_shares": {
+          "value": 174264,
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0001193125-26-066961",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "shares"
+        },
+        "operating_cash_flow": {
+          "value": -218090000,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "filed": "2026-02-24",
+          "accession": "0001193125-26-066961",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/0001193125-26-066961-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        }
+      },
+      {
+        "end": "2024-12-31",
+        "filed": "2025-02-24",
+        "accession": "0000950170-25-025603",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+        "eps": {
+          "value": -6.23,
+          "tag": "EarningsPerShareDiluted",
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD/shares"
+        },
+        "revenue": {
+          "value": 693398000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        },
+        "net_income": {
+          "value": -705809000,
+          "tag": "NetIncomeLoss",
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        },
+        "diluted_shares": {
+          "value": 119849,
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "shares"
+        },
+        "operating_cash_flow": {
+          "value": -189045000,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        }
+      },
+      {
+        "end": "2023-12-31",
+        "filed": "2025-02-24",
+        "accession": "0000950170-25-025603",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+        "eps": {
+          "value": -4.2,
+          "tag": "EarningsPerShareDiluted",
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD/shares"
+        },
+        "revenue": {
+          "value": 531822000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        },
+        "net_income": {
+          "value": -214118000,
+          "tag": "NetIncomeLoss",
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        },
+        "diluted_shares": {
+          "value": 63306,
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "shares"
+        },
+        "operating_cash_flow": {
+          "value": -214339000,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        }
+      },
+      {
+        "end": "2022-12-31",
+        "filed": "2025-02-24",
+        "accession": "0000950170-25-025603",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+        "eps": {
+          "value": -5.3,
+          "tag": "EarningsPerShareDiluted",
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD/shares"
+        },
+        "revenue": {
+          "value": 320668000,
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        },
+        "net_income": {
+          "value": -289811000,
+          "tag": "NetIncomeLoss",
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        },
+        "diluted_shares": {
+          "value": 63032,
+          "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "shares"
+        },
+        "operating_cash_flow": {
+          "value": -168204000,
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "filed": "2025-02-24",
+          "accession": "0000950170-25-025603",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1717115/000095017025025603/0000950170-25-025603-index.html",
+          "source": "SEC CompanyFacts US-GAAP",
+          "form": "10-K",
+          "unit": "USD"
+        }
+      }
+    ],
+    "forecast_eps": null,
+    "forecast_status": "Analyst forecasts are not connected; any forward EPS in the tool is a user assumption",
+    "basis": "Original annual US-GAAP reports, not quarterly or trailing-twelve-month earnings"
+  }
+}

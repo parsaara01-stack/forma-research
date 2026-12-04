@@ -4,8 +4,8 @@
   "name": "PARK HOTELS RESORTS INC",
   "group": "Real Estate",
   "weight_percent": 0.11,
-  "holding_price": 16.41,
-  "price_date": "2026-12-01",
+  "holding_price": 16.63,
+  "price_date": "2026-12-02",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -271,11 +271,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001617406.json",
     "sha256": "f17d3ee316402fdaa6e16797a1c8f9935072a76942cb9a45ab055c1a9de4f895",
-    "retrieved_at": "2026-11-27T17:34:41.594805+00:00",
+    "retrieved_at": "2026-12-04T16:09:42.605343+00:00",
     "raw_path": "data/raw/f17d3ee316402fdaa6e16797a1c8f9935072a76942cb9a45ab055c1a9de4f895.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1617406/000161740626000006/0001617406-26-000006-index.html",

@@ -4,8 +4,8 @@
   "name": "ANTERIS TECHNOLOGIES GLOBAL CORP",
   "group": "Health Care",
   "weight_percent": 0.02,
-  "holding_price": 6.2,
-  "price_date": "2026-12-01",
+  "holding_price": 6.34,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,12 +223,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002011514.json",
-    "sha256": "5bb536bb6e8b4d4f86b88cc039a4f2b64f45580c16cb9d0eecd9ff626132d4a5",
-    "retrieved_at": "2026-11-27T17:39:59.162131+00:00",
-    "raw_path": "data/raw/5bb536bb6e8b4d4f86b88cc039a4f2b64f45580c16cb9d0eecd9ff626132d4a5.json.gz"
+    "sha256": "1255ea2b1cab5abad6038e7ca3c000a474a317086105f20e2e87bca8933093f8",
+    "retrieved_at": "2026-12-04T16:13:26.973310+00:00",
+    "raw_path": "data/raw/1255ea2b1cab5abad6038e7ca3c000a474a317086105f20e2e87bca8933093f8.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/2011514/000114036126006977/0001140361-26-006977-index.html",
   "earnings": {

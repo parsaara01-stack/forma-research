@@ -5,7 +5,7 @@
   "group": "Information Technology",
   "weight_percent": 0.08,
   "holding_price": 33.8,
-  "price_date": "2026-12-01",
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001078075.json",
     "sha256": "4dc772879096db009960ca3b665d01c19aa13abb556766feea76d20c0b23162c",
-    "retrieved_at": "2026-11-27T17:35:08.524926+00:00",
+    "retrieved_at": "2026-12-04T16:10:11.353382+00:00",
     "raw_path": "data/raw/4dc772879096db009960ca3b665d01c19aa13abb556766feea76d20c0b23162c.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1078075/000107807526000050/0001078075-26-000050-index.html",

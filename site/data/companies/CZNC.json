@@ -4,8 +4,8 @@
   "name": "CITIZENS AND NORTHERN CORP",
   "group": "Financials",
   "weight_percent": 0.02,
-  "holding_price": 27.1,
-  "price_date": "2026-12-01",
+  "holding_price": 26.97,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -163,11 +163,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000810958.json",
     "sha256": "072378489fa61fbee6d562a9e58733b4c0327069207246191ed1127ca9267c0c",
-    "retrieved_at": "2026-11-27T17:39:52.662966+00:00",
+    "retrieved_at": "2026-12-04T16:13:32.982259+00:00",
     "raw_path": "data/raw/072378489fa61fbee6d562a9e58733b4c0327069207246191ed1127ca9267c0c.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/810958/000110465926024613/0001104659-26-024613-index.html",

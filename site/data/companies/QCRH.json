@@ -4,8 +4,8 @@
   "name": "QCR HOLDINGS INC",
   "group": "Financials",
   "weight_percent": 0.05,
-  "holding_price": 93.7,
-  "price_date": "2026-12-01",
+  "holding_price": 93.88,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -175,11 +175,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000906465.json",
     "sha256": "2f235508acad7c3b6fcfed2a2ea39909e814cafbc42ed43b690d82364598b6d8",
-    "retrieved_at": "2026-11-27T17:35:51.665460+00:00",
+    "retrieved_at": "2026-12-04T16:11:07.627286+00:00",
     "raw_path": "data/raw/2f235508acad7c3b6fcfed2a2ea39909e814cafbc42ed43b690d82364598b6d8.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/906465/000110465926021531/0001104659-26-021531-index.html",

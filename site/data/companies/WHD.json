@@ -4,8 +4,8 @@
   "name": "CACTUS CLASS A",
   "group": "Energy",
   "weight_percent": 0.15,
-  "holding_price": 62.46,
-  "price_date": "2026-12-01",
+  "holding_price": 62.53,
+  "price_date": "2026-12-02",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001699136.json",
     "sha256": "0c7bcbb1adbb362553ff585aa2632976d773a294971393cac9fef19c2775b31e",
-    "retrieved_at": "2026-11-27T17:34:02.593051+00:00",
+    "retrieved_at": "2026-12-04T16:09:06.885603+00:00",
     "raw_path": "data/raw/0c7bcbb1adbb362553ff585aa2632976d773a294971393cac9fef19c2775b31e.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1699136/000162828026012377/0001628280-26-012377-index.html",

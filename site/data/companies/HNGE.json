@@ -3,9 +3,9 @@
   "source_ticker": "HNGE",
   "name": "HINGE HEALTH CLASS A",
   "group": "Health Care",
-  "weight_percent": 0.17,
-  "holding_price": 108.39,
-  "price_date": "2026-12-01",
+  "weight_percent": 0.18,
+  "holding_price": 118.38,
+  "price_date": "2026-12-02",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001673743.json",
     "sha256": "4eee46bdcda87d301b2a459453931973e6994ed51c377526e8924a2142837cee",
-    "retrieved_at": "2026-11-27T17:33:53.594962+00:00",
+    "retrieved_at": "2026-12-04T16:08:50.775721+00:00",
     "raw_path": "data/raw/4eee46bdcda87d301b2a459453931973e6994ed51c377526e8924a2142837cee.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1673743/000162828026013808/0001628280-26-013808-index.html",

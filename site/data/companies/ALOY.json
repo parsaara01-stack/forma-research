@@ -4,8 +4,8 @@
   "name": "REALLOYS INC",
   "group": "Materials",
   "weight_percent": 0.01,
-  "holding_price": 4.87,
-  "price_date": "2026-12-01",
+  "holding_price": 5.0,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -187,12 +187,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001567900.json",
-    "sha256": "3f187e8d8a6bb3c92f1305fe40142ce454fce3cafe91508d1e53e1d23b701e84",
-    "retrieved_at": "2026-11-27T17:41:29.801929+00:00",
-    "raw_path": "data/raw/3f187e8d8a6bb3c92f1305fe40142ce454fce3cafe91508d1e53e1d23b701e84.json.gz"
+    "sha256": "b99d1aa57ecc58938ad41bf28a28d5273fc291f63f7d4c32b4f5dd8c977297a8",
+    "retrieved_at": "2026-12-04T16:14:26.907762+00:00",
+    "raw_path": "data/raw/b99d1aa57ecc58938ad41bf28a28d5273fc291f63f7d4c32b4f5dd8c977297a8.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1567900/000143774926005114/0001437749-26-005114-index.html",
   "earnings": {

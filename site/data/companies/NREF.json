@@ -4,8 +4,8 @@
   "name": "NEXPOINT REAL ESTATE FINANCE",
   "group": "Financials",
   "weight_percent": 0.0,
-  "holding_price": 11.89,
-  "price_date": "2026-12-01",
+  "holding_price": 11.61,
+  "price_date": "2026-12-02",
   "exchange": "NYSE",
   "facts": {
     "total_assets": {
@@ -163,11 +163,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001786248.json",
     "sha256": "554971b1bc2b77f8382fc6fca9d0d6a5847e6ffede394b23bb881a85a43a3700",
-    "retrieved_at": "2026-11-27T17:42:32.093543+00:00",
+    "retrieved_at": "2026-12-04T16:16:02.704589+00:00",
     "raw_path": "data/raw/554971b1bc2b77f8382fc6fca9d0d6a5847e6ffede394b23bb881a85a43a3700.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1786248/000119312526134672/0001193125-26-134672-index.html",

@@ -4,8 +4,8 @@
   "name": "STONEX GROUP INC",
   "group": "Financials",
   "weight_percent": 0.14,
-  "holding_price": 38.48,
-  "price_date": "2026-12-01",
+  "holding_price": 38.64,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -187,11 +187,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000913760.json",
     "sha256": "1de1785382ad8725a6f242c5d53f2dc6bde80814cabe55edc9683983965532f3",
-    "retrieved_at": "2026-11-27T17:34:10.052786+00:00",
+    "retrieved_at": "2026-12-04T16:09:10.199562+00:00",
     "raw_path": "data/raw/1de1785382ad8725a6f242c5d53f2dc6bde80814cabe55edc9683983965532f3.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/913760/000091376026000049/0000913760-26-000049-index.html",

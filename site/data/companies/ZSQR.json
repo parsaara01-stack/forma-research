@@ -4,8 +4,8 @@
   "name": "Z SQUARED INC",
   "group": "Information Technology",
   "weight_percent": 0.0,
-  "holding_price": 1.52,
-  "price_date": "2026-12-01",
+  "holding_price": 1.87,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001759186.json",
     "sha256": "97c80d2d176e1499dee15487166bb97c76545c9f617b62a6f5cdb44d7f2786a8",
-    "retrieved_at": "2026-11-27T17:42:38.539475+00:00",
+    "retrieved_at": "2026-12-04T16:16:15.279382+00:00",
     "raw_path": "data/raw/97c80d2d176e1499dee15487166bb97c76545c9f617b62a6f5cdb44d7f2786a8.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1759186/000168316826002026/0001683168-26-002026-index.html",

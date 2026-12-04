@@ -4,8 +4,8 @@
   "name": "MESA LABORATORIES",
   "group": "Health Care",
   "weight_percent": 0.03,
-  "holding_price": 141.54,
-  "price_date": "2026-12-01",
+  "holding_price": 145.63,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -259,11 +259,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000724004.json",
     "sha256": "b1a4bce5da0f3ec28e217804e9e9c2894e8806a4069bfef7b0035983a3d837d5",
-    "retrieved_at": "2026-11-27T17:38:00.278614+00:00",
+    "retrieved_at": "2026-12-04T16:12:32.197695+00:00",
     "raw_path": "data/raw/b1a4bce5da0f3ec28e217804e9e9c2894e8806a4069bfef7b0035983a3d837d5.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/724004/000072400426000047/0000724004-26-000047-index.html",

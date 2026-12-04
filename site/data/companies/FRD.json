@@ -4,8 +4,8 @@
   "name": "FRIEDMAN INDUSTRIES",
   "group": "Materials",
   "weight_percent": 0.01,
-  "holding_price": 38.29,
-  "price_date": "2026-12-01",
+  "holding_price": 38.15,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000039092.json",
     "sha256": "3b4b79d9f47f6bed4f10d458cd368b347a2b270b809758c998827412bc8d695e",
-    "retrieved_at": "2026-11-27T17:41:20.579174+00:00",
+    "retrieved_at": "2026-12-04T16:14:46.219249+00:00",
     "raw_path": "data/raw/3b4b79d9f47f6bed4f10d458cd368b347a2b270b809758c998827412bc8d695e.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/39092/000143774925020219/0001437749-25-020219-index.html",

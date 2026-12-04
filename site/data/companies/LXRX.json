@@ -4,8 +4,8 @@
   "name": "LEXICON PHARMACEUTICALS",
   "group": "Health Care",
   "weight_percent": 0.02,
-  "holding_price": 1.96,
-  "price_date": "2026-12-01",
+  "holding_price": 2.18,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -259,11 +259,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001062822.json",
     "sha256": "39fc7d6beb770df875ba48c21a77639bbd998b90ae325b2efcf7319a3f86961d",
-    "retrieved_at": "2026-11-27T17:40:24.021104+00:00",
+    "retrieved_at": "2026-12-04T16:13:28.365911+00:00",
     "raw_path": "data/raw/39fc7d6beb770df875ba48c21a77639bbd998b90ae325b2efcf7319a3f86961d.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1062822/000106282226000050/0001062822-26-000050-index.html",

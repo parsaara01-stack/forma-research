@@ -4,8 +4,8 @@
   "name": "CALUMET INC",
   "group": "Energy",
   "weight_percent": 0.07,
-  "holding_price": 29.09,
-  "price_date": "2026-12-01",
+  "holding_price": 31.23,
+  "price_date": "2026-12-02",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -307,11 +307,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002013745.json",
     "sha256": "224e71a9f5c24914fc99e335a404438292646c53f6c9b7be9909d7ca1e95b8b6",
-    "retrieved_at": "2026-11-27T17:35:34.337961+00:00",
+    "retrieved_at": "2026-12-04T16:10:26.286593+00:00",
     "raw_path": "data/raw/224e71a9f5c24914fc99e335a404438292646c53f6c9b7be9909d7ca1e95b8b6.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000007/0002013745-26-000007-index.html",

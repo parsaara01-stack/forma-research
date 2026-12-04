@@ -4,8 +4,8 @@
   "name": "RESOLUTE HOLDINGS MANAGEMENT INC",
   "group": "Industrials",
   "weight_percent": 0.02,
-  "holding_price": 156.71,
-  "price_date": "2026-12-01",
+  "holding_price": 154.5,
+  "price_date": "2026-12-02",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -259,11 +259,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-11-27",
+  "observation_cutoff": "2026-12-04",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002039497.json",
     "sha256": "83b936de574a0324cbd05218e5e2eb038c1f35a763a9e2374039ddd83aafe062",
-    "retrieved_at": "2026-11-27T17:39:34.985877+00:00",
+    "retrieved_at": "2026-12-04T16:13:02.191604+00:00",
     "raw_path": "data/raw/83b936de574a0324cbd05218e5e2eb038c1f35a763a9e2374039ddd83aafe062.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/2039497/000110465926027050/0001104659-26-027050-index.html",
