@@ -3,9 +3,9 @@
   "source_ticker": "BL",
   "name": "BLACKLINE",
   "group": "Information Technology",
-  "weight_percent": 0.05,
-  "holding_price": 27.08,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.04,
+  "holding_price": 26.06,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

@@ -3,9 +3,9 @@
   "source_ticker": "CXT",
   "name": "CRANE NXT",
   "group": "Information Technology",
-  "weight_percent": 0.09,
-  "holding_price": 54.97,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.1,
+  "holding_price": 57.17,
+  "price_date": "2026-12-04",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

@@ -3,9 +3,9 @@
   "source_ticker": "AREC",
   "name": "AMERICAN RESOURCES CORP CLASS A",
   "group": "Energy",
-  "weight_percent": 0.0,
-  "holding_price": 1.51,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.01,
+  "holding_price": 1.7,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

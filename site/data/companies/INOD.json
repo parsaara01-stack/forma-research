@@ -3,9 +3,9 @@
   "source_ticker": "INOD",
   "name": "INNODATA",
   "group": "Industrials",
-  "weight_percent": 0.04,
-  "holding_price": 33.11,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.03,
+  "holding_price": 31.36,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

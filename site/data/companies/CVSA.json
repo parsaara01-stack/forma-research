@@ -3,9 +3,9 @@
   "source_ticker": "CVSA",
   "name": "COVISTA",
   "group": "Consumer Discretionary",
-  "weight_percent": 0.13,
-  "holding_price": 114.0,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.14,
+  "holding_price": 118.03,
+  "price_date": "2026-12-04",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

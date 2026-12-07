@@ -3,9 +3,9 @@
   "source_ticker": "UUUU",
   "name": "ENERGY FUELS",
   "group": "Energy",
-  "weight_percent": 0.06,
-  "holding_price": 6.44,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.05,
+  "holding_price": 5.88,
+  "price_date": "2026-12-04",
   "exchange": "Nyse Mkt Llc",
   "facts": {
     "revenue": {

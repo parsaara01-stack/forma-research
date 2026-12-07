@@ -3,9 +3,9 @@
   "source_ticker": "PBF",
   "name": "PBF ENERGY CLASS A",
   "group": "Energy",
-  "weight_percent": 0.2,
-  "holding_price": 60.29,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.21,
+  "holding_price": 61.94,
+  "price_date": "2026-12-04",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

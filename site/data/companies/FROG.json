@@ -3,9 +3,9 @@
   "source_ticker": "FROG",
   "name": "JFROG",
   "group": "Information Technology",
-  "weight_percent": 0.43,
-  "holding_price": 116.66,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.45,
+  "holding_price": 120.1,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

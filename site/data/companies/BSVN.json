@@ -4,8 +4,8 @@
   "name": "BANK7 CORP",
   "group": "Financials",
   "weight_percent": 0.01,
-  "holding_price": 55.75,
-  "price_date": "2026-12-02",
+  "holding_price": 54.74,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

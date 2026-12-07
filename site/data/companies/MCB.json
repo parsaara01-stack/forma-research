@@ -3,9 +3,9 @@
   "source_ticker": "MCB",
   "name": "METROPOLITAN BANK HOLDING CORP",
   "group": "Financials",
-  "weight_percent": 0.04,
-  "holding_price": 90.77,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.03,
+  "holding_price": 86.38,
+  "price_date": "2026-12-04",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

@@ -3,9 +3,9 @@
   "source_ticker": "YELP",
   "name": "YELP",
   "group": "Communication",
-  "weight_percent": 0.04,
-  "holding_price": 19.68,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.03,
+  "holding_price": 19.34,
+  "price_date": "2026-12-04",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

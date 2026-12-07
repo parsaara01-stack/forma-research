@@ -3,9 +3,9 @@
   "source_ticker": "MAC",
   "name": "MACERICH REIT",
   "group": "Real Estate",
-  "weight_percent": 0.24,
-  "holding_price": 23.75,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.25,
+  "holding_price": 24.5,
+  "price_date": "2026-12-04",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

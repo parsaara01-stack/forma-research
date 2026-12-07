@@ -3,9 +3,9 @@
   "source_ticker": "HTZ",
   "name": "HERTZ GLOBAL HLDGS INC",
   "group": "Industrials",
-  "weight_percent": 0.01,
-  "holding_price": 1.09,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.0,
+  "holding_price": 1.03,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

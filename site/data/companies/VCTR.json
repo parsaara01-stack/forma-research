@@ -4,8 +4,8 @@
   "name": "VICTORY CAPITAL HOLDINGS CLASS A",
   "group": "Financials",
   "weight_percent": 0.19,
-  "holding_price": 126.48,
-  "price_date": "2026-12-02",
+  "holding_price": 125.0,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

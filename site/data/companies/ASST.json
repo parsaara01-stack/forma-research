@@ -3,9 +3,9 @@
   "source_ticker": "ASST",
   "name": "STRIVE INC CLASS A",
   "group": "Health Care",
-  "weight_percent": 0.04,
-  "holding_price": 14.64,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.03,
+  "holding_price": 10.35,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "total_assets": {

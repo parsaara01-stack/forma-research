@@ -3,9 +3,9 @@
   "source_ticker": "NJR",
   "name": "NEW JERSEY RESOURCES CORP",
   "group": "Utilities",
-  "weight_percent": 0.19,
-  "holding_price": 55.08,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.2,
+  "holding_price": 55.84,
+  "price_date": "2026-12-04",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

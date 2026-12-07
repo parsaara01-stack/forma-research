@@ -3,9 +3,9 @@
   "source_ticker": "TDUP",
   "name": "THREDUP CLASS A",
   "group": "Consumer Discretionary",
-  "weight_percent": 0.01,
-  "holding_price": 1.5,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.0,
+  "holding_price": 1.32,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

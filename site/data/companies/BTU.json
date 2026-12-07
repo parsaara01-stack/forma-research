@@ -3,9 +3,9 @@
   "source_ticker": "BTU",
   "name": "PEABODY ENERGY CORP",
   "group": "Energy",
-  "weight_percent": 0.08,
-  "holding_price": 17.91,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.07,
+  "holding_price": 15.91,
+  "price_date": "2026-12-04",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

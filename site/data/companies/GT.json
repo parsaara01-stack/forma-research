@@ -3,9 +3,9 @@
   "source_ticker": "GT",
   "name": "GOODYEAR TIRE & RUBBER",
   "group": "Consumer Discretionary",
-  "weight_percent": 0.03,
-  "holding_price": 3.15,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.04,
+  "holding_price": 3.49,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

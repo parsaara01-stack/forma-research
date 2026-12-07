@@ -3,9 +3,9 @@
   "source_ticker": "CCOI",
   "name": "COGENT COMMUNICATIONS HOLDINGS",
   "group": "Communication",
-  "weight_percent": 0.01,
-  "holding_price": 3.37,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.0,
+  "holding_price": 2.65,
+  "price_date": "2026-12-04",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

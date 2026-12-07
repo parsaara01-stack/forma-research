@@ -3,9 +3,9 @@
   "source_ticker": "BOOT",
   "name": "BOOT BARN HOLDINGS",
   "group": "Consumer Discretionary",
-  "weight_percent": 0.14,
-  "holding_price": 136.07,
-  "price_date": "2026-12-02",
+  "weight_percent": 0.15,
+  "holding_price": 139.0,
+  "price_date": "2026-12-04",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
