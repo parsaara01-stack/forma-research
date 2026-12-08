@@ -3,9 +3,9 @@
   "source_ticker": "VSH",
   "name": "VISHAY INTERTECHNOLOGY",
   "group": "Information Technology",
-  "weight_percent": 0.12,
-  "holding_price": 24.68,
-  "price_date": "2026-12-04",
+  "weight_percent": 0.11,
+  "holding_price": 23.39,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000103730.json",
     "sha256": "e504d91a9135c63b47a2ad8b55a2f79198cc75f0245e296cc594b0e0b4155dac",
-    "retrieved_at": "2026-12-04T16:09:27.525885+00:00",
+    "retrieved_at": "2026-12-08T19:39:49.992775+00:00",
     "raw_path": "data/raw/e504d91a9135c63b47a2ad8b55a2f79198cc75f0245e296cc594b0e0b4155dac.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/103730/000010373026000019/0000103730-26-000019-index.html",

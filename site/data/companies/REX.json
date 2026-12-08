@@ -4,8 +4,8 @@
   "name": "REX AMERICAN RESOURCES",
   "group": "Energy",
   "weight_percent": 0.03,
-  "holding_price": 34.38,
-  "price_date": "2026-12-04",
+  "holding_price": 33.72,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -187,12 +187,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000744187.json",
-    "sha256": "200d7ed8545eadfa8ecf4daae315eacf5c88bcb95caaa933f10df05d0918558a",
-    "retrieved_at": "2026-12-04T16:11:55.484543+00:00",
-    "raw_path": "data/raw/200d7ed8545eadfa8ecf4daae315eacf5c88bcb95caaa933f10df05d0918558a.json.gz"
+    "sha256": "91a53fd5c34ad6ab0e24e4269b4ce0ea5f7573897a4a176f45e1e1237f75a737",
+    "retrieved_at": "2026-12-08T19:42:17.486260+00:00",
+    "raw_path": "data/raw/91a53fd5c34ad6ab0e24e4269b4ce0ea5f7573897a4a176f45e1e1237f75a737.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/744187/000093041326000937/0000930413-26-000937-index.html",
   "earnings": {

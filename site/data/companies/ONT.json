@@ -4,8 +4,8 @@
   "name": "ONTERRIS",
   "group": "Industrials",
   "weight_percent": 0.03,
-  "holding_price": 24.8,
-  "price_date": "2026-12-04",
+  "holding_price": 24.99,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -283,11 +283,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001643615.json",
     "sha256": "bc7c5f674c64189764f3dc44c7dbb38430b204c3efa15a13495868a69485cdcf",
-    "retrieved_at": "2026-12-04T16:12:22.505116+00:00",
+    "retrieved_at": "2026-12-08T19:42:51.810448+00:00",
     "raw_path": "data/raw/bc7c5f674c64189764f3dc44c7dbb38430b204c3efa15a13495868a69485cdcf.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1643615/000119312526076511/0001193125-26-076511-index.html",

@@ -4,8 +4,8 @@
   "name": "CLAROS MORTGAGE TRUST INC",
   "group": "Financials",
   "weight_percent": 0.0,
-  "holding_price": 1.3,
-  "price_date": "2026-12-04",
+  "holding_price": 1.27,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001666291.json",
     "sha256": "a4103d044865242894dc0e749f7b93bac946fe494b2ebdf46a89815365e2a2c3",
-    "retrieved_at": "2026-12-04T16:15:53.417216+00:00",
+    "retrieved_at": "2026-12-08T19:46:43.605367+00:00",
     "raw_path": "data/raw/a4103d044865242894dc0e749f7b93bac946fe494b2ebdf46a89815365e2a2c3.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1666291/000119312526057455/0001193125-26-057455-index.html",

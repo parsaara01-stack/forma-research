@@ -4,8 +4,8 @@
   "name": "FIRST MERCHANTS",
   "group": "Financials",
   "weight_percent": 0.08,
-  "holding_price": 36.55,
-  "price_date": "2026-12-04",
+  "holding_price": 35.94,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -151,11 +151,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000712534.json",
     "sha256": "2d554383096d9d0dcce60fcb0235c1de31594b4f27ee1ac2a5d161b5d22a55de",
-    "retrieved_at": "2026-12-04T16:10:15.157984+00:00",
+    "retrieved_at": "2026-12-08T19:40:31.183164+00:00",
     "raw_path": "data/raw/2d554383096d9d0dcce60fcb0235c1de31594b4f27ee1ac2a5d161b5d22a55de.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/712534/000071253426000022/0000712534-26-000022-index.html",

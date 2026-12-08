@@ -4,11 +4,11 @@
   "name": "NORDIC AMERICAN TANKERS",
   "group": "Energy",
   "weight_percent": 0.05,
-  "holding_price": 6.83,
-  "price_date": "2026-12-04",
+  "holding_price": 7.14,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-04"
+  "refresh_error": "No supported annual facts by 2026-12-08"
 }

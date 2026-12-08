@@ -3,12 +3,12 @@
   "source_ticker": "BIP",
   "name": "BROOKFIELD INFRASTRUCTURE PARTNERS",
   "group": "Utilities",
-  "weight_percent": 0.2,
-  "holding_price": 46.51,
-  "price_date": "2026-12-04",
+  "weight_percent": 0.21,
+  "holding_price": 47.73,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-04"
+  "refresh_error": "No supported annual facts by 2026-12-08"
 }

@@ -4,8 +4,8 @@
   "name": "BJS RESTAURANTS INC",
   "group": "Consumer Discretionary",
   "weight_percent": 0.04,
-  "holding_price": 66.7,
-  "price_date": "2026-12-04",
+  "holding_price": 65.17,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001013488.json",
     "sha256": "b4b1ee6e17403ee866744f8adf962e97cd9a7e23de0dfdb00dca00f910888e41",
-    "retrieved_at": "2026-12-04T16:11:38.403811+00:00",
+    "retrieved_at": "2026-12-08T19:41:42.842717+00:00",
     "raw_path": "data/raw/b4b1ee6e17403ee866744f8adf962e97cd9a7e23de0dfdb00dca00f910888e41.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1013488/000119312526083331/0001193125-26-083331-index.html",

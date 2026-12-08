@@ -4,8 +4,8 @@
   "name": "NEXTDECADE",
   "group": "Energy",
   "weight_percent": 0.04,
-  "holding_price": 6.22,
-  "price_date": "2026-12-04",
+  "holding_price": 6.24,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -259,11 +259,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001612720.json",
     "sha256": "8c6ee050d1347dab8e1f93206f32b5f75aa83f94aba7a149c7ffc644af256885",
-    "retrieved_at": "2026-12-04T16:11:47.944406+00:00",
+    "retrieved_at": "2026-12-08T19:42:10.442927+00:00",
     "raw_path": "data/raw/8c6ee050d1347dab8e1f93206f32b5f75aa83f94aba7a149c7ffc644af256885.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1612720/000161272026000009/0001612720-26-000009-index.html",

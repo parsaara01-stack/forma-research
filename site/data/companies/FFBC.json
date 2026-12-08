@@ -4,8 +4,8 @@
   "name": "FIRST FINANCIAL BANCORP",
   "group": "Financials",
   "weight_percent": 0.11,
-  "holding_price": 29.62,
-  "price_date": "2026-12-04",
+  "holding_price": 29.03,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000708955.json",
     "sha256": "325bd9b3d144638d478284da25c747e0ed48b156e605f353e0cb871b1510cde6",
-    "retrieved_at": "2026-12-04T16:09:38.719904+00:00",
+    "retrieved_at": "2026-12-08T19:39:54.900497+00:00",
     "raw_path": "data/raw/325bd9b3d144638d478284da25c747e0ed48b156e605f353e0cb871b1510cde6.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/708955/000070895526000028/0000708955-26-000028-index.html",

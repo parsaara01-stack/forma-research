@@ -3,9 +3,9 @@
   "source_ticker": "AGX",
   "name": "ARGAN",
   "group": "Industrials",
-  "weight_percent": 0.15,
-  "holding_price": 314.64,
-  "price_date": "2026-12-04",
+  "weight_percent": 0.14,
+  "holding_price": 302.85,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100591.json",
     "sha256": "1147d9de48e92551da76beb44021fc280264844e2adabdfb224bc3539ff53e76",
-    "retrieved_at": "2026-12-04T16:09:07.114676+00:00",
+    "retrieved_at": "2026-12-08T19:39:22.560216+00:00",
     "raw_path": "data/raw/1147d9de48e92551da76beb44021fc280264844e2adabdfb224bc3539ff53e76.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926035216/0001104659-26-035216-index.html",

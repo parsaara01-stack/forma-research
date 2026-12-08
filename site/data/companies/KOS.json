@@ -4,8 +4,8 @@
   "name": "KOSMOS ENERGY",
   "group": "Energy",
   "weight_percent": 0.03,
-  "holding_price": 1.62,
-  "price_date": "2026-12-04",
+  "holding_price": 1.63,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -283,11 +283,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001509991.json",
     "sha256": "77bf0af08a5f5e3b86d181e91b4ac07cba29b486c5cc9b7fa8844f5b4757cd81",
-    "retrieved_at": "2026-12-04T16:11:55.908051+00:00",
+    "retrieved_at": "2026-12-08T19:42:20.817498+00:00",
     "raw_path": "data/raw/77bf0af08a5f5e3b86d181e91b4ac07cba29b486c5cc9b7fa8844f5b4757cd81.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1509991/000150999126000017/0001509991-26-000017-index.html",

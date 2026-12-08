@@ -4,8 +4,8 @@
   "name": "ADC THERAPEUTICS LTD",
   "group": "Health Care",
   "weight_percent": 0.01,
-  "holding_price": 1.68,
-  "price_date": "2026-12-04",
+  "holding_price": 1.58,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001771910.json",
     "sha256": "38c3c06afbaba6e57153798befa1676a4c28d020272f1e9ab77348d0757be6c1",
-    "retrieved_at": "2026-12-04T16:15:25.395563+00:00",
+    "retrieved_at": "2026-12-08T19:46:16.049149+00:00",
     "raw_path": "data/raw/38c3c06afbaba6e57153798befa1676a4c28d020272f1e9ab77348d0757be6c1.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1771910/000162828026016491/0001628280-26-016491-index.html",

@@ -4,8 +4,8 @@
   "name": "SOUTHWEST GAS HOLDINGS",
   "group": "Utilities",
   "weight_percent": 0.23,
-  "holding_price": 88.8,
-  "price_date": "2026-12-04",
+  "holding_price": 88.17,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "operating_income": {
@@ -295,11 +295,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001692115.json",
     "sha256": "d5d9a8f650cb3d672b09d5f7e3a34e37c49aa2c8e9b4af173b5cfad6fea09d40",
-    "retrieved_at": "2026-12-04T16:08:38.511499+00:00",
+    "retrieved_at": "2026-12-08T19:38:49.962360+00:00",
     "raw_path": "data/raw/d5d9a8f650cb3d672b09d5f7e3a34e37c49aa2c8e9b4af173b5cfad6fea09d40.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1692115/000169211526000062/0001692115-26-000062-index.html",

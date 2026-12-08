@@ -4,8 +4,8 @@
   "name": "THE VITA COCO COMPANY",
   "group": "Consumer Staples",
   "weight_percent": 0.1,
-  "holding_price": 61.83,
-  "price_date": "2026-12-04",
+  "holding_price": 59.6,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001482981.json",
     "sha256": "8c019c3b08595e21f95e7beba073011b897543b65cfc4db25f5847a0a669fc8c",
-    "retrieved_at": "2026-12-04T16:09:54.452986+00:00",
+    "retrieved_at": "2026-12-08T19:40:03.303224+00:00",
     "raw_path": "data/raw/8c019c3b08595e21f95e7beba073011b897543b65cfc4db25f5847a0a669fc8c.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1482981/000148298126000022/0001482981-26-000022-index.html",

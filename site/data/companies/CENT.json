@@ -4,8 +4,8 @@
   "name": "CENTRAL GARDEN AND PET",
   "group": "Consumer Staples",
   "weight_percent": 0.01,
-  "holding_price": 35.31,
-  "price_date": "2026-12-04",
+  "holding_price": 35.39,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -319,11 +319,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000887733.json",
     "sha256": "6ba92e9e3f5866e5126daf1719f8e9d09d6b1e7e27a172b0e1df4dad961fa147",
-    "retrieved_at": "2026-12-04T16:11:07.876141+00:00",
+    "retrieved_at": "2026-12-08T19:41:13.402653+00:00",
     "raw_path": "data/raw/6ba92e9e3f5866e5126daf1719f8e9d09d6b1e7e27a172b0e1df4dad961fa147.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/887733/000088773326000027/0000887733-26-000027-index.html",

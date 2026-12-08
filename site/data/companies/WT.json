@@ -4,8 +4,8 @@
   "name": "WISDOMTREE",
   "group": "Financials",
   "weight_percent": 0.1,
-  "holding_price": 21.19,
-  "price_date": "2026-12-04",
+  "holding_price": 20.89,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000880631.json",
     "sha256": "e1200bbbbb64cc2f395dc87a1e5ec6fbad45e76feadc7965351178b1734381a8",
-    "retrieved_at": "2026-12-04T16:09:48.575658+00:00",
+    "retrieved_at": "2026-12-08T19:40:01.563756+00:00",
     "raw_path": "data/raw/e1200bbbbb64cc2f395dc87a1e5ec6fbad45e76feadc7965351178b1734381a8.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/880631/000121465926002458/0001214659-26-002458-index.html",

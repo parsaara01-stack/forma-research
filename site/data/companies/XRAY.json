@@ -4,8 +4,8 @@
   "name": "DENTSPLY SIRONA",
   "group": "Health Care",
   "weight_percent": 0.06,
-  "holding_price": 8.1,
-  "price_date": "2026-12-04",
+  "holding_price": 8.53,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -319,11 +319,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000818479.json",
     "sha256": "16c616c3783ef7c4696e4d00bb4aed879092d987084e58474a14b2d748f4e432",
-    "retrieved_at": "2026-12-04T16:10:52.389008+00:00",
+    "retrieved_at": "2026-12-08T19:41:00.333074+00:00",
     "raw_path": "data/raw/16c616c3783ef7c4696e4d00bb4aed879092d987084e58474a14b2d748f4e432.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/818479/000081847926000075/0000818479-26-000075-index.html",

@@ -5,7 +5,7 @@
   "group": "Consumer Discretionary",
   "weight_percent": 0.0,
   "holding_price": 1.5,
-  "price_date": "2026-12-04",
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -199,11 +199,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001956744.json",
     "sha256": "067e62faade10361ee86425d9712ff1a5d6a3332bfb1d16a1d15b8ce36c41561",
-    "retrieved_at": "2026-12-04T16:16:18.743813+00:00",
+    "retrieved_at": "2026-12-08T19:47:06.046506+00:00",
     "raw_path": "data/raw/067e62faade10361ee86425d9712ff1a5d6a3332bfb1d16a1d15b8ce36c41561.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1956744/000149315226012723/0001493152-26-012723-index.html",

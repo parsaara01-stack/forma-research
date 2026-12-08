@@ -3,12 +3,12 @@
   "source_ticker": "MRX",
   "name": "MAREX GROUP LTD",
   "group": "Financials",
-  "weight_percent": 0.13,
-  "holding_price": 62.56,
-  "price_date": "2026-12-04",
+  "weight_percent": 0.14,
+  "holding_price": 64.39,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-04"
+  "refresh_error": "No supported annual facts by 2026-12-08"
 }

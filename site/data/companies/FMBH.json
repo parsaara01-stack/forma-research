@@ -4,8 +4,8 @@
   "name": "FIRST MID BANCSHARES INC",
   "group": "Financials",
   "weight_percent": 0.04,
-  "holding_price": 47.03,
-  "price_date": "2026-12-04",
+  "holding_price": 46.13,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -247,12 +247,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000700565.json",
-    "sha256": "83c43722be67cb6c57952f4e0595d498bd50fec5aab76fa69a319f9d58fe5723",
-    "retrieved_at": "2026-12-04T16:11:38.981388+00:00",
-    "raw_path": "data/raw/83c43722be67cb6c57952f4e0595d498bd50fec5aab76fa69a319f9d58fe5723.json.gz"
+    "sha256": "316113121364ef82539498c68811096507a538f5cfd91de5f2d9269d82dc58c5",
+    "retrieved_at": "2026-12-08T19:41:51.520110+00:00",
+    "raw_path": "data/raw/316113121364ef82539498c68811096507a538f5cfd91de5f2d9269d82dc58c5.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/700565/000119312526080847/0001193125-26-080847-index.html",
   "earnings": {

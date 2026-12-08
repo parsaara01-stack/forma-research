@@ -4,11 +4,11 @@
   "name": "VERSIGENT PLC",
   "group": "Consumer Discretionary",
   "weight_percent": 0.11,
-  "holding_price": 45.21,
-  "price_date": "2026-12-04",
+  "holding_price": 43.87,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-04"
+  "refresh_error": "No supported annual facts by 2026-12-08"
 }

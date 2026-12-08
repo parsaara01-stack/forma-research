@@ -5,7 +5,7 @@
   "group": "Health Care",
   "weight_percent": 0.01,
   "holding_price": 3.35,
-  "price_date": "2026-12-04",
+  "price_date": "2026-12-07",
   "exchange": "Nyse Mkt Llc",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001006281.json",
     "sha256": "459ce6509133a5a3db016f41889fe315d2837d57262134a8f4a15ba3a960dba0",
-    "retrieved_at": "2026-12-04T16:14:58.442096+00:00",
+    "retrieved_at": "2026-12-08T19:45:36.960166+00:00",
     "raw_path": "data/raw/459ce6509133a5a3db016f41889fe315d2837d57262134a8f4a15ba3a960dba0.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1006281/000110465926029858/0001104659-26-029858-index.html",

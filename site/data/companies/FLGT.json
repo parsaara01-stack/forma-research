@@ -4,8 +4,8 @@
   "name": "FULGENT GENETICS",
   "group": "Health Care",
   "weight_percent": 0.02,
-  "holding_price": 24.64,
-  "price_date": "2026-12-04",
+  "holding_price": 24.27,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001674930.json",
     "sha256": "dd70722c607d598785e511fe256793ace1a74331f4ea4397674cbc46aa5316ae",
-    "retrieved_at": "2026-12-04T16:13:36.345821+00:00",
+    "retrieved_at": "2026-12-08T19:44:25.123664+00:00",
     "raw_path": "data/raw/dd70722c607d598785e511fe256793ace1a74331f4ea4397674cbc46aa5316ae.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1674930/000119312526079169/0001193125-26-079169-index.html",

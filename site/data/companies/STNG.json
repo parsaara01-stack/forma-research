@@ -3,12 +3,12 @@
   "source_ticker": "STNG",
   "name": "SCORPIO TANKERS",
   "group": "Energy",
-  "weight_percent": 0.12,
-  "holding_price": 78.02,
-  "price_date": "2026-12-04",
+  "weight_percent": 0.13,
+  "holding_price": 80.32,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-04"
+  "refresh_error": "No supported annual facts by 2026-12-08"
 }

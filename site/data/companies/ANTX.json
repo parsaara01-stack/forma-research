@@ -4,8 +4,8 @@
   "name": "AN2 THERAPEUTICS INC",
   "group": "Health Care",
   "weight_percent": 0.01,
-  "holding_price": 6.51,
-  "price_date": "2026-12-04",
+  "holding_price": 6.12,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "operating_income": {
@@ -199,11 +199,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001880438.json",
     "sha256": "e9a9513cde4674471f4af69370d9a85734e19aa9a51855493f16e7548b67abae",
-    "retrieved_at": "2026-12-04T16:15:34.650452+00:00",
+    "retrieved_at": "2026-12-08T19:46:21.120467+00:00",
     "raw_path": "data/raw/e9a9513cde4674471f4af69370d9a85734e19aa9a51855493f16e7548b67abae.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1880438/000119312526110693/0001193125-26-110693-index.html",

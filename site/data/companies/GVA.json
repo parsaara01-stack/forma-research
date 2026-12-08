@@ -4,8 +4,8 @@
   "name": "GRANITE CONSTRUCTION",
   "group": "Industrials",
   "weight_percent": 0.2,
-  "holding_price": 129.55,
-  "price_date": "2026-12-04",
+  "holding_price": 126.73,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -247,11 +247,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000861459.json",
     "sha256": "ba28f814b301532f685b43beb4f7b0216cb69711581abb40a4f101792251493d",
-    "retrieved_at": "2026-12-04T16:08:43.252206+00:00",
+    "retrieved_at": "2026-12-08T19:38:57.603136+00:00",
     "raw_path": "data/raw/ba28f814b301532f685b43beb4f7b0216cb69711581abb40a4f101792251493d.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/861459/000086145926000004/0000861459-26-000004-index.html",

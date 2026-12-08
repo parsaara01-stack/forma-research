@@ -4,8 +4,8 @@
   "name": "RADNET",
   "group": "Health Care",
   "weight_percent": 0.18,
-  "holding_price": 72.6,
-  "price_date": "2026-12-04",
+  "holding_price": 70.64,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -319,11 +319,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000790526.json",
     "sha256": "36879f6c5f22a5e7302b5e0fcb1b1f839b1fb3f4fc6a95df644d5c63ee41d9b8",
-    "retrieved_at": "2026-12-04T16:08:58.415366+00:00",
+    "retrieved_at": "2026-12-08T19:39:07.936643+00:00",
     "raw_path": "data/raw/36879f6c5f22a5e7302b5e0fcb1b1f839b1fb3f4fc6a95df644d5c63ee41d9b8.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/790526/000162828026013337/0001628280-26-013337-index.html",

@@ -4,8 +4,8 @@
   "name": "SIGNET JEWELERS",
   "group": "Consumer Discretionary",
   "weight_percent": 0.14,
-  "holding_price": 102.3,
-  "price_date": "2026-12-04",
+  "holding_price": 101.86,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832988.json",
     "sha256": "d7f2a62b2d1f3f15fc95c0cf2ea35defb3cc0f3db24482954265690117e06203",
-    "retrieved_at": "2026-12-04T16:09:12.662292+00:00",
+    "retrieved_at": "2026-12-08T19:39:28.207781+00:00",
     "raw_path": "data/raw/d7f2a62b2d1f3f15fc95c0cf2ea35defb3cc0f3db24482954265690117e06203.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/0000832988-26-000055-index.html",

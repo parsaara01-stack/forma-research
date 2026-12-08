@@ -3,9 +3,9 @@
   "source_ticker": "MCRI",
   "name": "MONARCH CASINO AND RESORT",
   "group": "Consumer Discretionary",
-  "weight_percent": 0.04,
-  "holding_price": 106.27,
-  "price_date": "2026-12-04",
+  "weight_percent": 0.05,
+  "holding_price": 106.35,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000907242.json",
     "sha256": "cffc36176b7775408a39bf378c868c0931f2d76e90a953ab97c1b84e651e1d30",
-    "retrieved_at": "2026-12-04T16:11:31.193510+00:00",
+    "retrieved_at": "2026-12-08T19:41:39.804907+00:00",
     "raw_path": "data/raw/cffc36176b7775408a39bf378c868c0931f2d76e90a953ab97c1b84e651e1d30.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/907242/000110465926018717/0001104659-26-018717-index.html",

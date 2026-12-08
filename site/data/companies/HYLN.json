@@ -4,8 +4,8 @@
   "name": "HYLIION HOLDINGS CORP",
   "group": "Industrials",
   "weight_percent": 0.01,
-  "holding_price": 2.33,
-  "price_date": "2026-12-04",
+  "holding_price": 2.19,
+  "price_date": "2026-12-07",
   "exchange": "Nyse Mkt Llc",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001759631.json",
     "sha256": "911ee28f830d29dde604c45e2c3cd502a8ad1d17e09ba3d0cf2a788de4a667bd",
-    "retrieved_at": "2026-12-04T16:14:16.845645+00:00",
+    "retrieved_at": "2026-12-08T19:45:18.345494+00:00",
     "raw_path": "data/raw/911ee28f830d29dde604c45e2c3cd502a8ad1d17e09ba3d0cf2a788de4a667bd.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1759631/000162828026011278/0001628280-26-011278-index.html",

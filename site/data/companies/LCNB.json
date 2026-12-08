@@ -4,8 +4,8 @@
   "name": "LCNB CORP",
   "group": "Financials",
   "weight_percent": 0.01,
-  "holding_price": 19.28,
-  "price_date": "2026-12-04",
+  "holding_price": 18.85,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -175,11 +175,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001074902.json",
     "sha256": "c9b85cf971247deccaba831291c778d23e083ce4bfa83d81f5ea43082308a15a",
-    "retrieved_at": "2026-12-04T16:14:46.998900+00:00",
+    "retrieved_at": "2026-12-08T19:45:32.377671+00:00",
     "raw_path": "data/raw/c9b85cf971247deccaba831291c778d23e083ce4bfa83d81f5ea43082308a15a.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1074902/000143774926007758/0001437749-26-007758-index.html",

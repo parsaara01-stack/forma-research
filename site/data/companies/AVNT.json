@@ -4,8 +4,8 @@
   "name": "AVIENT CORP",
   "group": "Materials",
   "weight_percent": 0.15,
-  "holding_price": 47.05,
-  "price_date": "2026-12-04",
+  "holding_price": 46.11,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -295,11 +295,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001122976.json",
     "sha256": "a20855d00598139da73ada4f7cd069c0ef61260a8cfecfeae01f610cc41d3192",
-    "retrieved_at": "2026-12-04T16:09:09.214653+00:00",
+    "retrieved_at": "2026-12-08T19:39:21.051735+00:00",
     "raw_path": "data/raw/a20855d00598139da73ada4f7cd069c0ef61260a8cfecfeae01f610cc41d3192.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1122976/000112297626000039/0001122976-26-000039-index.html",

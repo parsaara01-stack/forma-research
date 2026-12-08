@@ -4,8 +4,8 @@
   "name": "HANCOCK WHITNEY",
   "group": "Financials",
   "weight_percent": 0.16,
-  "holding_price": 57.23,
-  "price_date": "2026-12-04",
+  "holding_price": 56.24,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -187,12 +187,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000750577.json",
-    "sha256": "3ea96a9f486fd93e865296c0e622fa5dce5c0c019744528597a52976d463f940",
-    "retrieved_at": "2026-12-04T16:08:55.102225+00:00",
-    "raw_path": "data/raw/3ea96a9f486fd93e865296c0e622fa5dce5c0c019744528597a52976d463f940.json.gz"
+    "sha256": "52e207ed074168e073a42e2f06e8b95f09887ffc053a800bc3114dfc959dc6ac",
+    "retrieved_at": "2026-12-08T19:39:12.563534+00:00",
+    "raw_path": "data/raw/52e207ed074168e073a42e2f06e8b95f09887ffc053a800bc3114dfc959dc6ac.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/750577/000119312526077903/0001193125-26-077903-index.html",
   "earnings": {

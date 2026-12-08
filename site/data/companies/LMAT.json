@@ -3,9 +3,9 @@
   "source_ticker": "LMAT",
   "name": "LEMAITRE VASCULAR",
   "group": "Health Care",
-  "weight_percent": 0.05,
-  "holding_price": 73.32,
-  "price_date": "2026-12-04",
+  "weight_percent": 0.06,
+  "holding_price": 73.31,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001158895.json",
     "sha256": "a7406aa5325b2864f0444efa05d91304f0888834bcf587dc9eee1007a4eb0754",
-    "retrieved_at": "2026-12-04T16:11:05.100658+00:00",
+    "retrieved_at": "2026-12-08T19:41:11.938623+00:00",
     "raw_path": "data/raw/a7406aa5325b2864f0444efa05d91304f0888834bcf587dc9eee1007a4eb0754.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1158895/000119312526073360/0001193125-26-073360-index.html",

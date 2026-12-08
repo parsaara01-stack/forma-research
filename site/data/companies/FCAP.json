@@ -4,8 +4,8 @@
   "name": "FIRST CAPITAL INC",
   "group": "Financials",
   "weight_percent": 0.01,
-  "holding_price": 65.61,
-  "price_date": "2026-12-04",
+  "holding_price": 64.66,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -187,11 +187,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070296.json",
     "sha256": "1730a187f86ba57232720af5aebe8b85e9a51e53e1465b68a6cffc9da4499ddc",
-    "retrieved_at": "2026-12-04T16:15:08.672839+00:00",
+    "retrieved_at": "2026-12-08T19:45:54.039997+00:00",
     "raw_path": "data/raw/1730a187f86ba57232720af5aebe8b85e9a51e53e1465b68a6cffc9da4499ddc.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1070296/000110465926037802/0001104659-26-037802-index.html",

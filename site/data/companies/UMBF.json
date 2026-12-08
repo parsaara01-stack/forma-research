@@ -4,8 +4,8 @@
   "name": "UMB FINANCIAL",
   "group": "Financials",
   "weight_percent": 0.31,
-  "holding_price": 124.19,
-  "price_date": "2026-12-04",
+  "holding_price": 121.35,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -199,11 +199,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000101382.json",
     "sha256": "a1b60e26236c3d0691b0ec61765f0aa3372114fdacab23fa6ee01b7817d8a416",
-    "retrieved_at": "2026-12-04T16:08:28.292848+00:00",
+    "retrieved_at": "2026-12-08T19:38:41.538380+00:00",
     "raw_path": "data/raw/a1b60e26236c3d0691b0ec61765f0aa3372114fdacab23fa6ee01b7817d8a416.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/101382/000119312526076496/0001193125-26-076496-index.html",

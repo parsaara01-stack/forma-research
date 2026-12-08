@@ -4,8 +4,8 @@
   "name": "RBB BANCORP",
   "group": "Financials",
   "weight_percent": 0.01,
-  "holding_price": 23.62,
-  "price_date": "2026-12-04",
+  "holding_price": 23.15,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -175,11 +175,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001499422.json",
     "sha256": "4b14dbfdb0a1bed563e9a5c9c3086350e1f6db598531ed83bc0ec6c1883fb27e",
-    "retrieved_at": "2026-12-04T16:13:47.407896+00:00",
+    "retrieved_at": "2026-12-08T19:44:35.044254+00:00",
     "raw_path": "data/raw/4b14dbfdb0a1bed563e9a5c9c3086350e1f6db598531ed83bc0ec6c1883fb27e.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1499422/000143774926007387/0001437749-26-007387-index.html",

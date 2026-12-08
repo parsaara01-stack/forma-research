@@ -4,8 +4,8 @@
   "name": "SAVARA",
   "group": "Health Care",
   "weight_percent": 0.02,
-  "holding_price": 4.47,
-  "price_date": "2026-12-04",
+  "holding_price": 4.15,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "operating_income": {
@@ -283,11 +283,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001160308.json",
     "sha256": "d1b725107c103f6907578130512a3473cdd549b30583f7ff651ee91f3f268b7f",
-    "retrieved_at": "2026-12-04T16:12:45.834679+00:00",
+    "retrieved_at": "2026-12-08T19:43:37.921226+00:00",
     "raw_path": "data/raw/d1b725107c103f6907578130512a3473cdd549b30583f7ff651ee91f3f268b7f.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1160308/000119312526105076/0001193125-26-105076-index.html",

@@ -5,7 +5,7 @@
   "group": "Industrials",
   "weight_percent": 0.0,
   "holding_price": 0.77,
-  "price_date": "2026-12-04",
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001845437.json",
     "sha256": "8450fca971943057f2ebaeeab3a954b235144305880b0f8e87efc74bf0bd20ba",
-    "retrieved_at": "2026-12-04T16:16:35.728820+00:00",
+    "retrieved_at": "2026-12-08T19:47:26.049336+00:00",
     "raw_path": "data/raw/8450fca971943057f2ebaeeab3a954b235144305880b0f8e87efc74bf0bd20ba.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1845437/000184543726000009/0001845437-26-000009-index.html",

@@ -5,7 +5,7 @@
   "group": "Energy",
   "weight_percent": 0.0,
   "holding_price": 3.36,
-  "price_date": "2026-12-04",
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001533924.json",
     "sha256": "3a646a24bee273d86dcc037296cd74b0e7280d8404acd2baaa6f3e8816553b1c",
-    "retrieved_at": "2026-12-04T16:15:48.840190+00:00",
+    "retrieved_at": "2026-12-08T19:46:37.912755+00:00",
     "raw_path": "data/raw/3a646a24bee273d86dcc037296cd74b0e7280d8404acd2baaa6f3e8816553b1c.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926025299/0001104659-26-025299-index.html",

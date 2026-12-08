@@ -4,8 +4,8 @@
   "name": "LIVEWIRE GROUP",
   "group": "Consumer Discretionary",
   "weight_percent": 0.0,
-  "holding_price": 1.84,
-  "price_date": "2026-12-04",
+  "holding_price": 1.7,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -271,11 +271,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001898795.json",
     "sha256": "b1e2aa5a21f3262990561518c93a1c8fad55b6c47ec18aece88ba27d465ded21",
-    "retrieved_at": "2026-12-04T16:16:32.953793+00:00",
+    "retrieved_at": "2026-12-08T19:47:24.916256+00:00",
     "raw_path": "data/raw/b1e2aa5a21f3262990561518c93a1c8fad55b6c47ec18aece88ba27d465ded21.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000028/0001898795-26-000028-index.html",

@@ -4,8 +4,8 @@
   "name": "INSPIRE MEDICAL SYSTEMS",
   "group": "Health Care",
   "weight_percent": 0.06,
-  "holding_price": 60.31,
-  "price_date": "2026-12-04",
+  "holding_price": 59.65,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001609550.json",
     "sha256": "be68e24e10a7cadd8eb8c6953d1306f7a2a37cee6be2a25436276d50a8f34daa",
-    "retrieved_at": "2026-12-04T16:11:01.063482+00:00",
+    "retrieved_at": "2026-12-08T19:41:02.756691+00:00",
     "raw_path": "data/raw/be68e24e10a7cadd8eb8c6953d1306f7a2a37cee6be2a25436276d50a8f34daa.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1609550/000160955026000016/0001609550-26-000016-index.html",

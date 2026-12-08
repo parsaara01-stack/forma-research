@@ -4,8 +4,8 @@
   "name": "10X GENOMICS CLASS A",
   "group": "Health Care",
   "weight_percent": 0.24,
-  "holding_price": 60.79,
-  "price_date": "2026-12-04",
+  "holding_price": 59.67,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001770787.json",
     "sha256": "aed69ac64c5b1898559b16ce519c14845c673549b6a2ecde121532b87716deda",
-    "retrieved_at": "2026-12-04T16:08:33.378785+00:00",
+    "retrieved_at": "2026-12-08T19:38:46.110251+00:00",
     "raw_path": "data/raw/aed69ac64c5b1898559b16ce519c14845c673549b6a2ecde121532b87716deda.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1770787/000162828026007822/0001628280-26-007822-index.html",

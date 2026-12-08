@@ -4,8 +4,8 @@
   "name": "SURGERY PARTNERS",
   "group": "Health Care",
   "weight_percent": 0.07,
-  "holding_price": 26.46,
-  "price_date": "2026-12-04",
+  "holding_price": 26.15,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -283,11 +283,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001638833.json",
     "sha256": "08830d61aab6b41fde95cdc65aa0006d529912f12ef1283aab7108567f77223e",
-    "retrieved_at": "2026-12-04T16:10:28.847942+00:00",
+    "retrieved_at": "2026-12-08T19:40:38.714614+00:00",
     "raw_path": "data/raw/08830d61aab6b41fde95cdc65aa0006d529912f12ef1283aab7108567f77223e.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1638833/000163883326000008/0001638833-26-000008-index.html",

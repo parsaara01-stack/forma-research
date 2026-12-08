@@ -4,8 +4,8 @@
   "name": "MATTHEWS INTERNATIONAL CORP CLASS",
   "group": "Consumer Discretionary",
   "weight_percent": 0.02,
-  "holding_price": 17.55,
-  "price_date": "2026-12-04",
+  "holding_price": 16.94,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -331,11 +331,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063296.json",
     "sha256": "f6ea048e0ba3ecdca71034c642333048a5b54fe200a31ed7bc1e1ebe6eae6363",
-    "retrieved_at": "2026-12-04T16:13:09.133159+00:00",
+    "retrieved_at": "2026-12-08T19:44:03.337629+00:00",
     "raw_path": "data/raw/f6ea048e0ba3ecdca71034c642333048a5b54fe200a31ed7bc1e1ebe6eae6363.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000154/0000063296-26-000154-index.html",

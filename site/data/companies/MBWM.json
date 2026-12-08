@@ -4,8 +4,8 @@
   "name": "MERCANTILE BANK",
   "group": "Financials",
   "weight_percent": 0.04,
-  "holding_price": 56.95,
-  "price_date": "2026-12-04",
+  "holding_price": 55.96,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -127,11 +127,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001042729.json",
     "sha256": "343f3060387d7e0f9e8de23d6b0f2deb0f73e5831ef2110ddee20a3cade1bf49",
-    "retrieved_at": "2026-12-04T16:11:52.700146+00:00",
+    "retrieved_at": "2026-12-08T19:42:12.685407+00:00",
     "raw_path": "data/raw/343f3060387d7e0f9e8de23d6b0f2deb0f73e5831ef2110ddee20a3cade1bf49.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1042729/000143774926005997/0001437749-26-005997-index.html",

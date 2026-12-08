@@ -3,9 +3,9 @@
   "source_ticker": "KRYS",
   "name": "KRYSTAL BIOTECH",
   "group": "Health Care",
-  "weight_percent": 0.32,
-  "holding_price": 362.18,
-  "price_date": "2026-12-04",
+  "weight_percent": 0.33,
+  "holding_price": 362.05,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001711279.json",
     "sha256": "ef0858f4a99b902caf7e4adc11d151549e9a9600f0f1e6fdafa598921737c6c3",
-    "retrieved_at": "2026-12-04T16:08:28.699566+00:00",
+    "retrieved_at": "2026-12-08T19:38:40.202082+00:00",
     "raw_path": "data/raw/ef0858f4a99b902caf7e4adc11d151549e9a9600f0f1e6fdafa598921737c6c3.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000016/0001711279-26-000016-index.html",

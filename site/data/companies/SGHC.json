@@ -4,11 +4,11 @@
   "name": "SUPER GROUP LTD",
   "group": "Consumer Discretionary",
   "weight_percent": 0.07,
-  "holding_price": 11.71,
-  "price_date": "2026-12-04",
+  "holding_price": 11.86,
+  "price_date": "2026-12-07",
   "exchange": "NYSE",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-04"
+  "refresh_error": "No supported annual facts by 2026-12-08"
 }

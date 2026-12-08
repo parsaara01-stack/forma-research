@@ -4,8 +4,8 @@
   "name": "CAPRICOR THERAPEUTICS",
   "group": "Health Care",
   "weight_percent": 0.0,
-  "holding_price": 2.07,
-  "price_date": "2026-12-04",
+  "holding_price": 1.96,
+  "price_date": "2026-12-07",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-04",
+  "observation_cutoff": "2026-12-08",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001133869.json",
     "sha256": "7bf380b61e239f7c17113f904ed37ba7b615f20e856eec82851d209a7ec049f9",
-    "retrieved_at": "2026-12-04T16:16:07.941736+00:00",
+    "retrieved_at": "2026-12-08T19:46:52.068345+00:00",
     "raw_path": "data/raw/7bf380b61e239f7c17113f904ed37ba7b615f20e856eec82851d209a7ec049f9.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926029580/0001104659-26-029580-index.html",
