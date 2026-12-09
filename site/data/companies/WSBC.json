@@ -4,8 +4,8 @@
   "name": "WESBANCO",
   "group": "Financials",
   "weight_percent": 0.12,
-  "holding_price": 34.08,
-  "price_date": "2026-12-07",
+  "holding_price": 34.11,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

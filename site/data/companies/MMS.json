@@ -1,11 +1,11 @@
 {
   "ticker": "MMS",
   "source_ticker": "MMS",
-  "name": "MAXIMUS",
+  "name": "MAXIMUS INC",
   "group": "Industrials",
   "weight_percent": 0.12,
-  "holding_price": 64.17,
-  "price_date": "2026-12-07",
+  "holding_price": 64.67,
+  "price_date": "2026-12-08",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

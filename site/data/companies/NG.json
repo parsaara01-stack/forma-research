@@ -2,10 +2,10 @@
   "ticker": "NG",
   "source_ticker": "NG",
   "name": "NOVAGOLD",
-  "group": "Materials",
+  "group": "Other",
   "weight_percent": 0.06,
-  "holding_price": 5.45,
-  "price_date": "2026-12-07",
+  "holding_price": 5.19,
+  "price_date": "2026-12-08",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

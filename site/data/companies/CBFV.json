@@ -3,9 +3,9 @@
   "source_ticker": "CBFV",
   "name": "CB FINANCIAL SERVICES INC",
   "group": "Financials",
-  "weight_percent": 0.0,
-  "holding_price": 38.79,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.01,
+  "holding_price": 39.36,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

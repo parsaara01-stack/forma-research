@@ -4,8 +4,8 @@
   "name": "INDEPENDENT BANK CORP",
   "group": "Financials",
   "weight_percent": 0.13,
-  "holding_price": 76.09,
-  "price_date": "2026-12-07",
+  "holding_price": 76.0,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

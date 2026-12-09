@@ -3,9 +3,9 @@
   "source_ticker": "UMBF",
   "name": "UMB FINANCIAL",
   "group": "Financials",
-  "weight_percent": 0.31,
-  "holding_price": 121.35,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.32,
+  "holding_price": 123.37,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

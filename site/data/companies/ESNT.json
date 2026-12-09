@@ -3,9 +3,9 @@
   "source_ticker": "ESNT",
   "name": "ESSENT GROUP",
   "group": "Financials",
-  "weight_percent": 0.21,
-  "holding_price": 65.4,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.2,
+  "holding_price": 64.4,
+  "price_date": "2026-12-08",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

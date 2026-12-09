@@ -3,9 +3,9 @@
   "source_ticker": "PLUG",
   "name": "PLUG POWER",
   "group": "Industrials",
-  "weight_percent": 0.06,
-  "holding_price": 1.16,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.05,
+  "holding_price": 1.13,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

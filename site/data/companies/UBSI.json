@@ -3,9 +3,9 @@
   "source_ticker": "UBSI",
   "name": "UNITED BANKSHARES",
   "group": "Financials",
-  "weight_percent": 0.21,
-  "holding_price": 43.95,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.2,
+  "holding_price": 43.92,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

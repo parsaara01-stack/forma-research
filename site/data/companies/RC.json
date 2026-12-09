@@ -4,8 +4,8 @@
   "name": "READY CAPITAL",
   "group": "Financials",
   "weight_percent": 0.0,
-  "holding_price": 0.45,
-  "price_date": "2026-12-07",
+  "holding_price": 5.45,
+  "price_date": "2026-12-08",
   "exchange": "NYSE",
   "facts": {
     "total_assets": {

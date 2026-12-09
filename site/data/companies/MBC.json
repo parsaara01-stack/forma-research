@@ -3,9 +3,9 @@
   "source_ticker": "MBC",
   "name": "MASTERBRAND",
   "group": "Industrials",
-  "weight_percent": 0.05,
-  "holding_price": 6.46,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.04,
+  "holding_price": 6.33,
+  "price_date": "2026-12-08",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

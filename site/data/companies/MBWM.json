@@ -4,8 +4,8 @@
   "name": "MERCANTILE BANK",
   "group": "Financials",
   "weight_percent": 0.04,
-  "holding_price": 55.96,
-  "price_date": "2026-12-07",
+  "holding_price": 55.8,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

@@ -3,9 +3,9 @@
   "source_ticker": "PCVX",
   "name": "VAXCYTE",
   "group": "Health Care",
-  "weight_percent": 0.24,
-  "holding_price": 49.78,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.23,
+  "holding_price": 48.0,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "operating_income": {

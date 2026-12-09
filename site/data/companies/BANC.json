@@ -3,9 +3,9 @@
   "source_ticker": "BANC",
   "name": "BANC OF CALIFORNIA",
   "group": "Financials",
-  "weight_percent": 0.07,
-  "holding_price": 15.35,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.08,
+  "holding_price": 15.5,
+  "price_date": "2026-12-08",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

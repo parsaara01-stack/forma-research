@@ -1,0 +1,13 @@
+{
+  "facts": {},
+  "metrics": {},
+  "observation_status": "missing",
+  "ticker": "NVGS",
+  "source_ticker": "NVGS",
+  "name": "NAVIGATOR GAS PLC",
+  "group": "Energy",
+  "weight_percent": 0.02,
+  "holding_price": 19.67,
+  "price_date": "2026-12-08",
+  "exchange": "NYSE"
+}

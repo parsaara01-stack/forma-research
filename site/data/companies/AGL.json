@@ -3,9 +3,9 @@
   "source_ticker": "AGL",
   "name": "AGILON HEALTH",
   "group": "Health Care",
-  "weight_percent": 0.05,
-  "holding_price": 103.3,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.04,
+  "holding_price": 101.05,
+  "price_date": "2026-12-08",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

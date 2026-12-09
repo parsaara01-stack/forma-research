@@ -4,8 +4,8 @@
   "name": "ALECTOR",
   "group": "Health Care",
   "weight_percent": 0.01,
-  "holding_price": 3.29,
-  "price_date": "2026-12-07",
+  "holding_price": 3.0,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

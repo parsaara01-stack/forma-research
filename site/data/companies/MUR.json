@@ -3,9 +3,9 @@
   "source_ticker": "MUR",
   "name": "MURPHY OIL",
   "group": "Energy",
-  "weight_percent": 0.16,
-  "holding_price": 32.25,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.15,
+  "holding_price": 31.77,
+  "price_date": "2026-12-08",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

@@ -3,9 +3,9 @@
   "source_ticker": "ABCB",
   "name": "AMERIS BANCORP",
   "group": "Financials",
-  "weight_percent": 0.18,
+  "weight_percent": 0.17,
   "holding_price": 75.37,
-  "price_date": "2026-12-07",
+  "price_date": "2026-12-08",
   "exchange": "NYSE",
   "facts": {
     "net_income": {

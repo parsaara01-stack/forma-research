@@ -3,9 +3,9 @@
   "source_ticker": "CLMT",
   "name": "CALUMET INC",
   "group": "Energy",
-  "weight_percent": 0.08,
-  "holding_price": 31.23,
-  "price_date": "2026-12-07",
+  "weight_percent": 0.07,
+  "holding_price": 29.63,
+  "price_date": "2026-12-08",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
