@@ -4,8 +4,8 @@
   "name": "1-800 FLOWERS.COM CLASS A",
   "group": "Consumer Discretionary",
   "weight_percent": 0.0,
-  "holding_price": 1.5,
-  "price_date": "2026-12-08",
+  "holding_price": 1.53,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -259,12 +259,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001084869.json",
-    "sha256": "d9747842bc47d6cd7c9a61994715966bd85bc490ae151f2b3ecc56f04a2e89d2",
-    "retrieved_at": "2026-12-08T19:47:25.047361+00:00",
-    "raw_path": "data/raw/d9747842bc47d6cd7c9a61994715966bd85bc490ae151f2b3ecc56f04a2e89d2.json.gz"
+    "sha256": "b317ab692550b61f84ecc9fd3629ba86c1a6da389f35210250252b2e75c74d0b",
+    "retrieved_at": "2026-12-11T00:36:02.539608+00:00",
+    "raw_path": "data/raw/b317ab692550b61f84ecc9fd3629ba86c1a6da389f35210250252b2e75c74d0b.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1084869/000108486926000029/0001084869-26-000029-index.html",
   "earnings": {

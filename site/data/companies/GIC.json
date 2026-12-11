@@ -4,8 +4,8 @@
   "name": "GLOBAL INDUSTRIAL",
   "group": "Industrials",
   "weight_percent": 0.02,
-  "holding_price": 44.89,
-  "price_date": "2026-12-08",
+  "holding_price": 45.97,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -247,11 +247,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000945114.json",
     "sha256": "1ca6e53d96e4b50eb722935ee75be88eaeb4f3420aa3bdcbef77a59b43c2928d",
-    "retrieved_at": "2026-12-08T19:43:27.201105+00:00",
+    "retrieved_at": "2026-12-11T00:32:04.562610+00:00",
     "raw_path": "data/raw/1ca6e53d96e4b50eb722935ee75be88eaeb4f3420aa3bdcbef77a59b43c2928d.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/945114/000162828026012945/0001628280-26-012945-index.html",

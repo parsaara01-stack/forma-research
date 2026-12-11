@@ -4,8 +4,8 @@
   "name": "HARROW",
   "group": "Health Care",
   "weight_percent": 0.04,
-  "holding_price": 35.71,
-  "price_date": "2026-12-08",
+  "holding_price": 35.62,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001360214.json",
     "sha256": "9f8d4e542b1002887b22fee1e1dd026e1ba6a49850b987a94a63518b6c4c1092",
-    "retrieved_at": "2026-12-08T19:41:49.242109+00:00",
+    "retrieved_at": "2026-12-11T00:28:21.314129+00:00",
     "raw_path": "data/raw/9f8d4e542b1002887b22fee1e1dd026e1ba6a49850b987a94a63518b6c4c1092.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1360214/000149315226008562/0001493152-26-008562-index.html",

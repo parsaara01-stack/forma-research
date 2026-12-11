@@ -4,8 +4,8 @@
   "name": "RH",
   "group": "Consumer Discretionary",
   "weight_percent": 0.05,
-  "holding_price": 89.25,
-  "price_date": "2026-12-08",
+  "holding_price": 89.89,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -211,12 +211,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001528849.json",
-    "sha256": "14de959787e4fbc0d3c57b54b1cd1475fae5a293fcbe2e105e2afb3a5d1fadc4",
-    "retrieved_at": "2026-12-08T19:41:28.512630+00:00",
-    "raw_path": "data/raw/14de959787e4fbc0d3c57b54b1cd1475fae5a293fcbe2e105e2afb3a5d1fadc4.json.gz"
+    "sha256": "78582dc3ddaa50147baffa5832c54d0eb620058c2944f8737c3d7bdaea5dc1b9",
+    "retrieved_at": "2026-12-11T00:27:58.708558+00:00",
+    "raw_path": "data/raw/78582dc3ddaa50147baffa5832c54d0eb620058c2944f8737c3d7bdaea5dc1b9.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926037992/0001104659-26-037992-index.html",
   "earnings": {

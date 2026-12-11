@@ -4,8 +4,8 @@
   "name": "PHREESIA",
   "group": "Health Care",
   "weight_percent": 0.02,
-  "holding_price": 11.71,
-  "price_date": "2026-12-08",
+  "holding_price": 11.43,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -295,11 +295,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001412408.json",
     "sha256": "c6bc5901b398bbda67e1959f11c19838ecb77477e7fbc1e698ce5614d0847d24",
-    "retrieved_at": "2026-12-08T19:43:49.620232+00:00",
+    "retrieved_at": "2026-12-11T00:32:28.315303+00:00",
     "raw_path": "data/raw/c6bc5901b398bbda67e1959f11c19838ecb77477e7fbc1e698ce5614d0847d24.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240826000079/0001412408-26-000079-index.html",

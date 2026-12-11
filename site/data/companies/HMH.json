@@ -4,11 +4,11 @@
   "name": "HMH HOLDING INC CLASS A",
   "group": "Energy",
   "weight_percent": 0.01,
-  "holding_price": 12.76,
-  "price_date": "2026-12-08",
+  "holding_price": 13.17,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-08"
+  "refresh_error": "No supported annual facts by 2026-12-11"
 }

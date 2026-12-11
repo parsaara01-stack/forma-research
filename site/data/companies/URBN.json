@@ -4,8 +4,8 @@
   "name": "URBAN OUTFITTERS",
   "group": "Consumer Discretionary",
   "weight_percent": 0.14,
-  "holding_price": 70.67,
-  "price_date": "2026-12-08",
+  "holding_price": 71.86,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,12 +235,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000912615.json",
-    "sha256": "599de331deb91df8992ac928a19f7a0859170783e4cbcc86a10fce9a6fb5bf8c",
-    "retrieved_at": "2026-12-08T19:39:24.654914+00:00",
-    "raw_path": "data/raw/599de331deb91df8992ac928a19f7a0859170783e4cbcc86a10fce9a6fb5bf8c.json.gz"
+    "sha256": "08c16e6b25718486740389fdde929eb6dc08dbaeda7667e98927c5150a25cb6a",
+    "retrieved_at": "2026-12-11T00:26:01.862541+00:00",
+    "raw_path": "data/raw/08c16e6b25718486740389fdde929eb6dc08dbaeda7667e98927c5150a25cb6a.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/912615/000119312526137916/0001193125-26-137916-index.html",
   "earnings": {

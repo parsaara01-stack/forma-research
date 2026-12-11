@@ -4,8 +4,8 @@
   "name": "LOVESAC COMPANY",
   "group": "Consumer Discretionary",
   "weight_percent": 0.01,
-  "holding_price": 12.01,
-  "price_date": "2026-12-08",
+  "holding_price": 11.72,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,12 +235,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001701758.json",
-    "sha256": "720078157ddba25e81b1a4b2a0ba9b54270dd750640c18b98eee5f001ecb2b84",
-    "retrieved_at": "2026-12-08T19:46:14.046514+00:00",
-    "raw_path": "data/raw/720078157ddba25e81b1a4b2a0ba9b54270dd750640c18b98eee5f001ecb2b84.json.gz"
+    "sha256": "6f3ad9b13b5ac19b1bbf54e652e9e9b4e473eefd98e21b91f33a6c4f69724687",
+    "retrieved_at": "2026-12-11T00:34:46.492265+00:00",
+    "raw_path": "data/raw/6f3ad9b13b5ac19b1bbf54e652e9e9b4e473eefd98e21b91f33a6c4f69724687.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1701758/000162828026022929/0001628280-26-022929-index.html",
   "earnings": {

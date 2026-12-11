@@ -3,9 +3,9 @@
   "source_ticker": "VAC",
   "name": "MARRIOTT VACATIONS WORLDWIDE",
   "group": "Consumer Discretionary",
-  "weight_percent": 0.11,
-  "holding_price": 109.19,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.12,
+  "holding_price": 120.66,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -259,11 +259,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001524358.json",
     "sha256": "ade6452c174f6ed4888f0a1a247970847ec077cc3c967cda097ec0e8be7032ee",
-    "retrieved_at": "2026-12-08T19:39:56.387239+00:00",
+    "retrieved_at": "2026-12-11T00:26:17.133282+00:00",
     "raw_path": "data/raw/ade6452c174f6ed4888f0a1a247970847ec077cc3c967cda097ec0e8be7032ee.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000010/0001524358-26-000010-index.html",

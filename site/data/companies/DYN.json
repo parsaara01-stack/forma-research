@@ -3,9 +3,9 @@
   "source_ticker": "DYN",
   "name": "DYNE THERAPEUTICS",
   "group": "Health Care",
-  "weight_percent": 0.09,
-  "holding_price": 17.53,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.1,
+  "holding_price": 18.71,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "operating_income": {
@@ -283,11 +283,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001818794.json",
     "sha256": "7702c1ff243e00faed63bdbec3d3cf69b35404164140678baeb9124f63899c0c",
-    "retrieved_at": "2026-12-08T19:40:07.331826+00:00",
+    "retrieved_at": "2026-12-11T00:26:37.903604+00:00",
     "raw_path": "data/raw/7702c1ff243e00faed63bdbec3d3cf69b35404164140678baeb9124f63899c0c.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1818794/000119312526084178/0001193125-26-084178-index.html",

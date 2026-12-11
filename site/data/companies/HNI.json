@@ -4,8 +4,8 @@
   "name": "HNI",
   "group": "Industrials",
   "weight_percent": 0.13,
-  "holding_price": 51.11,
-  "price_date": "2026-12-08",
+  "holding_price": 51.5,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -331,11 +331,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048287.json",
     "sha256": "03edbd966ef68d75ddc415181c4640ae8e24d1cdc8b3f75e784ca429f114cdc7",
-    "retrieved_at": "2026-12-08T19:39:35.313826+00:00",
+    "retrieved_at": "2026-12-11T00:26:07.758973+00:00",
     "raw_path": "data/raw/03edbd966ef68d75ddc415181c4640ae8e24d1cdc8b3f75e784ca429f114cdc7.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/48287/000004828726000084/0000048287-26-000084-index.html",

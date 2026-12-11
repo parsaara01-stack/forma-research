@@ -3,9 +3,9 @@
   "source_ticker": "CCOI",
   "name": "COGENT COMMUNICATIONS HOLDINGS",
   "group": "Communication",
-  "weight_percent": 0.0,
-  "holding_price": 2.7,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.01,
+  "holding_price": 2.95,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -271,11 +271,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001158324.json",
     "sha256": "d8727f2f8ff039437c28b4c0569e2c8d8acb9eb061dad62bf0a7f921f15d4913",
-    "retrieved_at": "2026-12-08T19:46:35.647845+00:00",
+    "retrieved_at": "2026-12-11T00:34:56.902914+00:00",
     "raw_path": "data/raw/d8727f2f8ff039437c28b4c0569e2c8d8acb9eb061dad62bf0a7f921f15d4913.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926017968/0001104659-26-017968-index.html",

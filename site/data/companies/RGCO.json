@@ -3,9 +3,9 @@
   "source_ticker": "RGCO",
   "name": "RGC RESOURCES INC",
   "group": "Utilities",
-  "weight_percent": 0.01,
-  "holding_price": 22.74,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.0,
+  "holding_price": 21.73,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -319,12 +319,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001069533.json",
-    "sha256": "72731fd058e6c16f16999a47c065f35b2a41e4123e237cc98f8463e4f78f9bf3",
-    "retrieved_at": "2026-12-08T19:46:28.334048+00:00",
-    "raw_path": "data/raw/72731fd058e6c16f16999a47c065f35b2a41e4123e237cc98f8463e4f78f9bf3.json.gz"
+    "sha256": "947aaa7a4496d75a17bb74b8989f1cc32d88f6c14092616d3d4a1e1026dbc3f5",
+    "retrieved_at": "2026-12-11T00:34:59.865027+00:00",
+    "raw_path": "data/raw/947aaa7a4496d75a17bb74b8989f1cc32d88f6c14092616d3d4a1e1026dbc3f5.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038672/0001437749-26-038672-index.html",
   "earnings": {

@@ -4,8 +4,8 @@
   "name": "G III APPAREL GROUP",
   "group": "Consumer Discretionary",
   "weight_percent": 0.04,
-  "holding_price": 28.15,
-  "price_date": "2026-12-08",
+  "holding_price": 29.45,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -259,12 +259,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000821002.json",
-    "sha256": "aa7ad148dc212090beeae911dee3ccce8116c9524c8046852337665540c070f5",
-    "retrieved_at": "2026-12-08T19:42:02.405613+00:00",
-    "raw_path": "data/raw/aa7ad148dc212090beeae911dee3ccce8116c9524c8046852337665540c070f5.json.gz"
+    "sha256": "c33ddede039faca7e177c96e7494c98db8f757c94725c72111a2d036a1652ba8",
+    "retrieved_at": "2026-12-11T00:28:29.924933+00:00",
+    "raw_path": "data/raw/c33ddede039faca7e177c96e7494c98db8f757c94725c72111a2d036a1652ba8.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926033891/0001104659-26-033891-index.html",
   "earnings": {

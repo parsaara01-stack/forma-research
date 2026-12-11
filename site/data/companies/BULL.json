@@ -3,12 +3,12 @@
   "source_ticker": "BULL",
   "name": "WEBULL CORP CLASS A",
   "group": "Financials",
-  "weight_percent": 0.04,
-  "holding_price": 3.68,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.05,
+  "holding_price": 3.98,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-08"
+  "refresh_error": "No supported annual facts by 2026-12-11"
 }

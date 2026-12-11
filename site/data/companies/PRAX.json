@@ -4,8 +4,8 @@
   "name": "PRAXIS PRECISION MEDICINES",
   "group": "Health Care",
   "weight_percent": 0.33,
-  "holding_price": 371.0,
-  "price_date": "2026-12-08",
+  "holding_price": 373.58,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001689548.json",
     "sha256": "253c7c4081cf319d22cd528fc877dba3b8cb0a3d6b2cc2c362286accb809c007",
-    "retrieved_at": "2026-12-08T19:38:38.920164+00:00",
+    "retrieved_at": "2026-12-11T00:25:13.896475+00:00",
     "raw_path": "data/raw/253c7c4081cf319d22cd528fc877dba3b8cb0a3d6b2cc2c362286accb809c007.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000029/0001689548-26-000029-index.html",

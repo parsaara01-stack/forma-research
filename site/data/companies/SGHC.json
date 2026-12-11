@@ -1,14 +1,14 @@
 {
   "ticker": "SGHC",
   "source_ticker": "SGHC",
-  "name": "SUPER GROUP LTD",
+  "name": "SUPER GROUP",
   "group": "Consumer Discretionary",
   "weight_percent": 0.07,
-  "holding_price": 11.64,
-  "price_date": "2026-12-08",
+  "holding_price": 11.63,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-08"
+  "refresh_error": "No supported annual facts by 2026-12-11"
 }

@@ -4,8 +4,8 @@
   "name": "RENT THE RUNWAY CLASS A",
   "group": "Consumer Discretionary",
   "weight_percent": 0.0,
-  "holding_price": 1.54,
-  "price_date": "2026-12-08",
+  "holding_price": 1.61,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -247,12 +247,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001468327.json",
-    "sha256": "dd960e2e2c958cf95919c0e0dcc8c71bcde9ded06ac677a3843d8347695f207b",
-    "retrieved_at": "2026-12-08T19:47:31.483348+00:00",
-    "raw_path": "data/raw/dd960e2e2c958cf95919c0e0dcc8c71bcde9ded06ac677a3843d8347695f207b.json.gz"
+    "sha256": "677a18aedbe4b9ca54e8046a5c9b60358a00648e064d02f840ac1ab72db6810e",
+    "retrieved_at": "2026-12-11T00:36:05.546264+00:00",
+    "raw_path": "data/raw/677a18aedbe4b9ca54e8046a5c9b60358a00648e064d02f840ac1ab72db6810e.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1468327/000146832726000020/0001468327-26-000020-index.html",
   "earnings": {

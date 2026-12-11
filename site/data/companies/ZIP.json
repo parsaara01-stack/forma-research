@@ -3,9 +3,9 @@
   "source_ticker": "ZIP",
   "name": "ZIPRECRUITER INC CLASS A",
   "group": "Communication",
-  "weight_percent": 0.02,
-  "holding_price": 6.48,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.01,
+  "holding_price": 6.3,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -247,11 +247,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001617553.json",
     "sha256": "2653254ec8847cbcce0852130322772a194e99f2768d8946a4dba5809d551c3f",
-    "retrieved_at": "2026-12-08T19:44:29.494127+00:00",
+    "retrieved_at": "2026-12-11T00:33:04.488832+00:00",
     "raw_path": "data/raw/2653254ec8847cbcce0852130322772a194e99f2768d8946a4dba5809d551c3f.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1617553/000161755326000016/0001617553-26-000016-index.html",

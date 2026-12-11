@@ -3,9 +3,9 @@
   "source_ticker": "PVLA",
   "name": "PALVELLA THERAPEUTICS INC",
   "group": "Health Care",
-  "weight_percent": 0.07,
-  "holding_price": 157.58,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.06,
+  "holding_price": 153.69,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "operating_income": {
@@ -187,11 +187,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001583648.json",
     "sha256": "8ef3eb8434e0c3c432053f8f31986d419d8439f027e1b462c88f7d2668ae02ef",
-    "retrieved_at": "2026-12-08T19:40:53.786503+00:00",
+    "retrieved_at": "2026-12-11T00:27:27.312449+00:00",
     "raw_path": "data/raw/8ef3eb8434e0c3c432053f8f31986d419d8439f027e1b462c88f7d2668ae02ef.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526133372/0001193125-26-133372-index.html",

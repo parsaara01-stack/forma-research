@@ -4,8 +4,8 @@
   "name": "DOLE PLC",
   "group": "Consumer Staples",
   "weight_percent": 0.04,
-  "holding_price": 13.49,
-  "price_date": "2026-12-08",
+  "holding_price": 13.61,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -307,11 +307,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001857475.json",
     "sha256": "0e41379faac111358a5428c0063388d9dd5fd046f8ea399cabedb31dcc4e979d",
-    "retrieved_at": "2026-12-08T19:42:09.208750+00:00",
+    "retrieved_at": "2026-12-11T00:28:27.228700+00:00",
     "raw_path": "data/raw/0e41379faac111358a5428c0063388d9dd5fd046f8ea399cabedb31dcc4e979d.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1857475/000185747526000028/0001857475-26-000028-index.html",

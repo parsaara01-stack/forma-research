@@ -4,8 +4,8 @@
   "name": "AMBARELLA",
   "group": "Information Technology",
   "weight_percent": 0.05,
-  "holding_price": 32.16,
-  "price_date": "2026-12-08",
+  "holding_price": 31.94,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001280263.json",
     "sha256": "5dcb1adb56a0707e620de1caa46bd421ca96aa9a42e46cbd5d1d7ff73bd7a2f9",
-    "retrieved_at": "2026-12-08T19:41:35.292083+00:00",
+    "retrieved_at": "2026-12-11T00:28:03.260210+00:00",
     "raw_path": "data/raw/5dcb1adb56a0707e620de1caa46bd421ca96aa9a42e46cbd5d1d7ff73bd7a2f9.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1280263/000119312526119321/0001193125-26-119321-index.html",

@@ -4,8 +4,8 @@
   "name": "CITI TRENDS INC",
   "group": "Consumer Discretionary",
   "weight_percent": 0.01,
-  "holding_price": 35.05,
-  "price_date": "2026-12-08",
+  "holding_price": 37.66,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -211,12 +211,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318484.json",
-    "sha256": "428097e019442871b5723806634fdfd55d30226816e7de705cc8fef3a55dc853",
-    "retrieved_at": "2026-12-08T19:45:22.232821+00:00",
-    "raw_path": "data/raw/428097e019442871b5723806634fdfd55d30226816e7de705cc8fef3a55dc853.json.gz"
+    "sha256": "091e654526bbdc61e9829c794a0fc759e265093bbfecfdcd22a9a808dd4e8238",
+    "retrieved_at": "2026-12-11T00:33:46.140079+00:00",
+    "raw_path": "data/raw/091e654526bbdc61e9829c794a0fc759e265093bbfecfdcd22a9a808dd4e8238.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926043813/0001104659-26-043813-index.html",
   "earnings": {

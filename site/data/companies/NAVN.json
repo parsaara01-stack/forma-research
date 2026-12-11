@@ -3,9 +3,9 @@
   "source_ticker": "NAVN",
   "name": "NAVAN CLASS A",
   "group": "Consumer Discretionary",
-  "weight_percent": 0.11,
-  "holding_price": 28.75,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.12,
+  "holding_price": 33.84,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,12 +223,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639723.json",
-    "sha256": "e70d106c3bc6ad60ac005b50ab4426cc10bb4c31b99502422b1790cbb0c21191",
-    "retrieved_at": "2026-12-08T19:39:56.641691+00:00",
-    "raw_path": "data/raw/e70d106c3bc6ad60ac005b50ab4426cc10bb4c31b99502422b1790cbb0c21191.json.gz"
+    "sha256": "ce42efc3d34c54539929461c8db6cded06dd3d0dab7484c4e8c9beeed8f7c4f3",
+    "retrieved_at": "2026-12-11T00:26:11.539635+00:00",
+    "raw_path": "data/raw/ce42efc3d34c54539929461c8db6cded06dd3d0dab7484c4e8c9beeed8f7c4f3.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026023250/0001628280-26-023250-index.html",
   "earnings": {

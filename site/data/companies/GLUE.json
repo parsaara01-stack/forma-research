@@ -4,8 +4,8 @@
   "name": "MONTE ROSA THERAPEUTICS",
   "group": "Health Care",
   "weight_percent": 0.02,
-  "holding_price": 9.38,
-  "price_date": "2026-12-08",
+  "holding_price": 9.66,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001826457.json",
     "sha256": "1a286c99b94a496ca6bbbbc6e3a2c351764389c620925abfbeb3803c85c59845",
-    "retrieved_at": "2026-12-08T19:43:13.663895+00:00",
+    "retrieved_at": "2026-12-11T00:32:01.616081+00:00",
     "raw_path": "data/raw/1a286c99b94a496ca6bbbbc6e3a2c351764389c620925abfbeb3803c85c59845.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526109360/0001193125-26-109360-index.html",

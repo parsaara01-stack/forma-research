@@ -4,8 +4,8 @@
   "name": "KURA SUSHI USA",
   "group": "Consumer Discretionary",
   "weight_percent": 0.0,
-  "holding_price": 20.3,
-  "price_date": "2026-12-08",
+  "holding_price": 20.36,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,12 +235,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001772177.json",
-    "sha256": "0e018535d6b98bc182c26cb5f2378821706433bed5f9cb61086910aa5987904f",
-    "retrieved_at": "2026-12-08T19:46:30.912888+00:00",
-    "raw_path": "data/raw/0e018535d6b98bc182c26cb5f2378821706433bed5f9cb61086910aa5987904f.json.gz"
+    "sha256": "422ff9661ce97afc2df4d98f58d8d4cc65e719915be38c4b7586356c986fdce6",
+    "retrieved_at": "2026-12-11T00:34:59.573966+00:00",
+    "raw_path": "data/raw/422ff9661ce97afc2df4d98f58d8d4cc65e719915be38c4b7586356c986fdce6.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1772177/000119312526449960/0001193125-26-449960-index.html",
   "earnings": {

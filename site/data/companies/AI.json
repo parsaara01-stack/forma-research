@@ -4,8 +4,8 @@
   "name": "C3 AI CLASS A",
   "group": "Information Technology",
   "weight_percent": 0.03,
-  "holding_price": 5.85,
-  "price_date": "2026-12-08",
+  "holding_price": 5.65,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -235,12 +235,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001577526.json",
-    "sha256": "c456ee49e0d66c093b29590a202b941c6d917b918515dc104dd419254b454871",
-    "retrieved_at": "2026-12-08T19:42:33.196922+00:00",
-    "raw_path": "data/raw/c456ee49e0d66c093b29590a202b941c6d917b918515dc104dd419254b454871.json.gz"
+    "sha256": "87dad38a7fd57bf5f8834afff13c8f3b365a12b38f4fe42d4c0859d2945ef4a9",
+    "retrieved_at": "2026-12-11T00:31:20.775960+00:00",
+    "raw_path": "data/raw/87dad38a7fd57bf5f8834afff13c8f3b365a12b38f4fe42d4c0859d2945ef4a9.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000078/0001577526-26-000078-index.html",
   "earnings": {

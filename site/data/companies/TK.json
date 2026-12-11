@@ -4,11 +4,11 @@
   "name": "TEEKAY CORPORATION CORP LTD",
   "group": "Energy",
   "weight_percent": 0.03,
-  "holding_price": 14.22,
-  "price_date": "2026-12-08",
+  "holding_price": 14.2,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-08"
+  "refresh_error": "No supported annual facts by 2026-12-11"
 }

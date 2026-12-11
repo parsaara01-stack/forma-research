@@ -3,9 +3,9 @@
   "source_ticker": "TRVI",
   "name": "TREVI THERAPEUTICS",
   "group": "Health Care",
-  "weight_percent": 0.05,
-  "holding_price": 14.24,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.06,
+  "holding_price": 14.75,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "operating_income": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001563880.json",
     "sha256": "482a530ad29ecc377e9779080e38ed4ed15c19626c5ad3e412a883fda3a0cd97",
-    "retrieved_at": "2026-12-08T19:41:11.520973+00:00",
+    "retrieved_at": "2026-12-11T00:27:41.687738+00:00",
     "raw_path": "data/raw/482a530ad29ecc377e9779080e38ed4ed15c19626c5ad3e412a883fda3a0cd97.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1563880/000119312526110783/0001193125-26-110783-index.html",

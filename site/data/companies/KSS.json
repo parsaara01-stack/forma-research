@@ -4,8 +4,8 @@
   "name": "KOHLS CORP",
   "group": "Consumer Discretionary",
   "weight_percent": 0.09,
-  "holding_price": 24.31,
-  "price_date": "2026-12-08",
+  "holding_price": 24.2,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885639.json",
     "sha256": "451d14c6159bfa00acadb8aa8507bc16767c997ec623eecea0288588930c91ea",
-    "retrieved_at": "2026-12-08T19:40:08.562565+00:00",
+    "retrieved_at": "2026-12-11T00:26:44.037363+00:00",
     "raw_path": "data/raw/451d14c6159bfa00acadb8aa8507bc16767c997ec623eecea0288588930c91ea.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526115982/0001193125-26-115982-index.html",

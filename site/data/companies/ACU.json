@@ -4,8 +4,8 @@
   "name": "ACME UNITED CORP",
   "group": "Health Care",
   "weight_percent": 0.01,
-  "holding_price": 67.21,
-  "price_date": "2026-12-08",
+  "holding_price": 66.39,
+  "price_date": "2026-12-09",
   "exchange": "Nyse Mkt Llc",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002098.json",
     "sha256": "c7f6c4863220ab94658306b9a479395e03c0cdf587a865ffd9e762fa66816311",
-    "retrieved_at": "2026-12-08T19:45:55.793622+00:00",
+    "retrieved_at": "2026-12-11T00:34:27.526524+00:00",
     "raw_path": "data/raw/c7f6c4863220ab94658306b9a479395e03c0cdf587a865ffd9e762fa66816311.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/2098/000119312526102079/0001193125-26-102079-index.html",

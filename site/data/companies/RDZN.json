@@ -4,8 +4,8 @@
   "name": "ROADZEN INC",
   "group": "Information Technology",
   "weight_percent": 0.0,
-  "holding_price": 0.98,
-  "price_date": "2026-12-08",
+  "holding_price": 0.9,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -247,11 +247,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868640.json",
     "sha256": "419e6fb4624f6cfe177d270e976bd104e6c10fcb736d49d717269f780109f5f4",
-    "retrieved_at": "2026-12-08T19:47:25.512548+00:00",
+    "retrieved_at": "2026-12-11T00:35:56.149087+00:00",
     "raw_path": "data/raw/419e6fb4624f6cfe177d270e976bd104e6c10fcb736d49d717269f780109f5f4.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226031069/0001493152-26-031069-index.html",

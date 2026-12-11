@@ -4,8 +4,8 @@
   "name": "CONSTRUCTION PARTNERS CLASS A",
   "group": "Industrials",
   "weight_percent": 0.13,
-  "holding_price": 74.63,
-  "price_date": "2026-12-08",
+  "holding_price": 77.46,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -331,11 +331,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001718227.json",
     "sha256": "44d9a81652aa951326c9dbf126b8cce847b152b8a3bd3b9d176409f58f617b6c",
-    "retrieved_at": "2026-12-08T19:39:40.879981+00:00",
+    "retrieved_at": "2026-12-11T00:26:07.588529+00:00",
     "raw_path": "data/raw/44d9a81652aa951326c9dbf126b8cce847b152b8a3bd3b9d176409f58f617b6c.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1718227/000162828026075744/0001628280-26-075744-index.html",

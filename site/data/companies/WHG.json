@@ -4,8 +4,8 @@
   "name": "WESTWOOD HOLDINGS GROUP INC",
   "group": "Financials",
   "weight_percent": 0.0,
-  "holding_price": 14.54,
-  "price_date": "2026-12-08",
+  "holding_price": 13.49,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -199,11 +199,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001165002.json",
     "sha256": "fa5a099d395a6ae68ec61d875f51e458d52491cc3b8e1b0e88d3544804455a33",
-    "retrieved_at": "2026-12-08T19:46:50.349920+00:00",
+    "retrieved_at": "2026-12-11T00:35:25.889144+00:00",
     "raw_path": "data/raw/fa5a099d395a6ae68ec61d875f51e458d52491cc3b8e1b0e88d3544804455a33.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1165002/000116500226000020/0001165002-26-000020-index.html",

@@ -4,8 +4,8 @@
   "name": "PATRICK INDUSTRIES",
   "group": "Consumer Discretionary",
   "weight_percent": 0.1,
-  "holding_price": 83.61,
-  "price_date": "2026-12-08",
+  "holding_price": 85.44,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -331,11 +331,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000076605.json",
     "sha256": "813fb8b779a29253b1d38c1724706ed2c7a8cc8b34945855e1d1ceddffbcf2fb",
-    "retrieved_at": "2026-12-08T19:40:10.564785+00:00",
+    "retrieved_at": "2026-12-11T00:26:41.346616+00:00",
     "raw_path": "data/raw/813fb8b779a29253b1d38c1724706ed2c7a8cc8b34945855e1d1ceddffbcf2fb.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/76605/000007660526000013/0000076605-26-000013-index.html",

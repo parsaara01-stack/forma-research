@@ -4,8 +4,8 @@
   "name": "AMYLYX PHARMACEUTICALS",
   "group": "Health Care",
   "weight_percent": 0.11,
-  "holding_price": 30.22,
-  "price_date": "2026-12-08",
+  "holding_price": 31.67,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001658551.json",
     "sha256": "1e6dd826949cbb44b4978a38ebb2a8f45b0c6a5dec075f3a587b89e5ce281082",
-    "retrieved_at": "2026-12-08T19:39:50.482905+00:00",
+    "retrieved_at": "2026-12-11T00:26:22.049340+00:00",
     "raw_path": "data/raw/1e6dd826949cbb44b4978a38ebb2a8f45b0c6a5dec075f3a587b89e5ce281082.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1658551/000119312526086645/0001193125-26-086645-index.html",

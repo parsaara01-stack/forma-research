@@ -3,9 +3,9 @@
   "source_ticker": "FSS",
   "name": "FEDERAL SIGNAL CORP",
   "group": "Industrials",
-  "weight_percent": 0.24,
-  "holding_price": 112.41,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.25,
+  "holding_price": 117.86,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -331,11 +331,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000277509.json",
     "sha256": "f9fe07502f30c1e93539a16157a4a3a163d3a6280c31c85c4e981ef4e8edb0b3",
-    "retrieved_at": "2026-12-08T19:38:47.984689+00:00",
+    "retrieved_at": "2026-12-11T00:25:19.899863+00:00",
     "raw_path": "data/raw/f9fe07502f30c1e93539a16157a4a3a163d3a6280c31c85c4e981ef4e8edb0b3.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/277509/000162828026011576/0001628280-26-011576-index.html",

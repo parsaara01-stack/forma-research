@@ -4,8 +4,8 @@
   "name": "SUNRUN INC",
   "group": "Industrials",
   "weight_percent": 0.06,
-  "holding_price": 6.87,
-  "price_date": "2026-12-08",
+  "holding_price": 7.27,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -271,11 +271,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001469367.json",
     "sha256": "e916d4ae94d2876a888e716b67284c5784b257abb6f7197257574955b00a6204",
-    "retrieved_at": "2026-12-08T19:41:05.878726+00:00",
+    "retrieved_at": "2026-12-11T00:27:33.226907+00:00",
     "raw_path": "data/raw/e916d4ae94d2876a888e716b67284c5784b257abb6f7197257574955b00a6204.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026012289/0001628280-26-012289-index.html",

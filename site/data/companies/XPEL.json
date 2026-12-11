@@ -3,9 +3,9 @@
   "source_ticker": "XPEL",
   "name": "XPEL",
   "group": "Consumer Discretionary",
-  "weight_percent": 0.03,
-  "holding_price": 37.52,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.04,
+  "holding_price": 38.1,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001767258.json",
     "sha256": "aa80a73aa7acab9460d9801e0d7bbc4f2e695574ec4d1756dac629fe5942dda3",
-    "retrieved_at": "2026-12-08T19:42:14.215937+00:00",
+    "retrieved_at": "2026-12-11T00:28:39.626352+00:00",
     "raw_path": "data/raw/aa80a73aa7acab9460d9801e0d7bbc4f2e695574ec4d1756dac629fe5942dda3.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1767258/000176725826000014/0001767258-26-000014-index.html",

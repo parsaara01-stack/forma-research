@@ -4,8 +4,8 @@
   "name": "JOBY AVIATION CLASS A",
   "group": "Industrials",
   "weight_percent": 0.09,
-  "holding_price": 3.72,
-  "price_date": "2026-12-08",
+  "holding_price": 3.69,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001819848.json",
     "sha256": "eca8327079b1a8008c6ab57fef5e584e27cf26411f731aa7378adf0a1f3a2d83",
-    "retrieved_at": "2026-12-08T19:40:22.226443+00:00",
+    "retrieved_at": "2026-12-11T00:26:53.304905+00:00",
     "raw_path": "data/raw/eca8327079b1a8008c6ab57fef5e584e27cf26411f731aa7378adf0a1f3a2d83.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/0001819848-26-000160-index.html",

@@ -4,8 +4,8 @@
   "name": "CARETRUST REIT",
   "group": "Real Estate",
   "weight_percent": 0.32,
-  "holding_price": 38.46,
-  "price_date": "2026-12-08",
+  "holding_price": 38.51,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -247,11 +247,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001590717.json",
     "sha256": "8ccc2309cf53a233faca785c0d208c0e62609d33ab6391718f2bb0a09ad05043",
-    "retrieved_at": "2026-12-08T19:38:40.371114+00:00",
+    "retrieved_at": "2026-12-11T00:25:14.543243+00:00",
     "raw_path": "data/raw/8ccc2309cf53a233faca785c0d208c0e62609d33ab6391718f2bb0a09ad05043.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1590717/000162828026007664/0001628280-26-007664-index.html",

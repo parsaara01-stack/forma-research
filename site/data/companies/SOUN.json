@@ -4,8 +4,8 @@
   "name": "SOUNDHOUND AI CLASS A",
   "group": "Information Technology",
   "weight_percent": 0.04,
-  "holding_price": 2.82,
-  "price_date": "2026-12-08",
+  "holding_price": 2.85,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001840856.json",
     "sha256": "f27dbcfd4a877657da366af46c773a20275a66e48e65f7b7729b32f1282ebdb5",
-    "retrieved_at": "2026-12-08T19:41:47.706245+00:00",
+    "retrieved_at": "2026-12-11T00:28:17.466034+00:00",
     "raw_path": "data/raw/f27dbcfd4a877657da366af46c773a20275a66e48e65f7b7729b32f1282ebdb5.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1840856/000184085626000006/0001840856-26-000006-index.html",

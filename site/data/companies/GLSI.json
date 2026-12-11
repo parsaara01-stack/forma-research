@@ -4,8 +4,8 @@
   "name": "GREENWICH LIFESCIENCES INC",
   "group": "Health Care",
   "weight_percent": 0.01,
-  "holding_price": 19.56,
-  "price_date": "2026-12-08",
+  "holding_price": 18.02,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "operating_income": {
@@ -187,11 +187,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001799788.json",
     "sha256": "8778911822766e72b571ecdd691218fbc70176bda573bcc3d354423e8cc86885",
-    "retrieved_at": "2026-12-08T19:46:18.233900+00:00",
+    "retrieved_at": "2026-12-11T00:34:55.684045+00:00",
     "raw_path": "data/raw/8778911822766e72b571ecdd691218fbc70176bda573bcc3d354423e8cc86885.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1799788/000149315226026651/0001493152-26-026651-index.html",

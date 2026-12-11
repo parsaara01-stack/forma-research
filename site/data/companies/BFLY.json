@@ -3,9 +3,9 @@
   "source_ticker": "BFLY",
   "name": "BUTTERFLY NETWORK CLASS A",
   "group": "Health Care",
-  "weight_percent": 0.05,
-  "holding_price": 6.11,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.04,
+  "holding_price": 5.81,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001804176.json",
     "sha256": "0b9acdd3e70c66d756ba62e856d058f43c30dc817b1ac2a2a45c46c0ad7c1ea3",
-    "retrieved_at": "2026-12-08T19:41:38.271949+00:00",
+    "retrieved_at": "2026-12-11T00:28:10.268543+00:00",
     "raw_path": "data/raw/0b9acdd3e70c66d756ba62e856d058f43c30dc817b1ac2a2a45c46c0ad7c1ea3.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1804176/000180417626000009/0001804176-26-000009-index.html",

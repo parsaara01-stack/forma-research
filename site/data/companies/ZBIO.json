@@ -4,8 +4,8 @@
   "name": "ZENAS BIOPHARMA",
   "group": "Health Care",
   "weight_percent": 0.03,
-  "holding_price": 25.96,
-  "price_date": "2026-12-08",
+  "holding_price": 27.37,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001953926.json",
     "sha256": "bb93a4a6bedf8ad4cd021c1c4f3d237895636e5b06836152250fa860e44d0c99",
-    "retrieved_at": "2026-12-08T19:42:36.450213+00:00",
+    "retrieved_at": "2026-12-11T00:28:45.108935+00:00",
     "raw_path": "data/raw/bb93a4a6bedf8ad4cd021c1c4f3d237895636e5b06836152250fa860e44d0c99.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926027964/0001104659-26-027964-index.html",

@@ -3,9 +3,9 @@
   "source_ticker": "ONDS",
   "name": "ONDAS INC",
   "group": "Information Technology",
-  "weight_percent": 0.07,
-  "holding_price": 3.95,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.08,
+  "holding_price": 4.12,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,12 +235,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001646188.json",
-    "sha256": "96d98c028b9ce8bc57a3be69709cf01fc474db129254e9cca9e160de7f33eb3b",
-    "retrieved_at": "2026-12-08T19:40:33.573525+00:00",
-    "raw_path": "data/raw/96d98c028b9ce8bc57a3be69709cf01fc474db129254e9cca9e160de7f33eb3b.json.gz"
+    "sha256": "8a3a0b6324dd497a1c5de88c6fa0d7def708fc1b611d353563e4dde6c452931c",
+    "retrieved_at": "2026-12-11T00:27:05.262489+00:00",
+    "raw_path": "data/raw/8a3a0b6324dd497a1c5de88c6fa0d7def708fc1b611d353563e4dde6c452931c.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026035981/0001213900-26-035981-index.html",
   "earnings": {

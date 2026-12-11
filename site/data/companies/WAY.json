@@ -4,8 +4,8 @@
   "name": "WAYSTAR HOLDING",
   "group": "Health Care",
   "weight_percent": 0.11,
-  "holding_price": 28.16,
-  "price_date": "2026-12-08",
+  "holding_price": 28.09,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -295,11 +295,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001990354.json",
     "sha256": "1047489d724ba0d0ecda809ff6e2543ca38276dfdafc2c914f67d0f89f01b961",
-    "retrieved_at": "2026-12-08T19:39:55.088784+00:00",
+    "retrieved_at": "2026-12-11T00:26:27.243718+00:00",
     "raw_path": "data/raw/1047489d724ba0d0ecda809ff6e2543ca38276dfdafc2c914f67d0f89f01b961.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1990354/000199035426000011/0001990354-26-000011-index.html",

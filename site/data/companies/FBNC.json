@@ -4,8 +4,8 @@
   "name": "FIRST BANCORP",
   "group": "Financials",
   "weight_percent": 0.08,
-  "holding_price": 57.55,
-  "price_date": "2026-12-08",
+  "holding_price": 56.97,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -259,11 +259,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000811589.json",
     "sha256": "2d0967a1dd3331f6aaf0d8f3eb2c7234d1addc3b2921c934d1cd5b5ec2ebfac7",
-    "retrieved_at": "2026-12-08T19:40:25.660014+00:00",
+    "retrieved_at": "2026-12-11T00:26:58.672687+00:00",
     "raw_path": "data/raw/2d0967a1dd3331f6aaf0d8f3eb2c7234d1addc3b2921c934d1cd5b5ec2ebfac7.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/811589/000081158926000051/0000811589-26-000051-index.html",

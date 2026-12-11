@@ -4,11 +4,11 @@
   "name": "NAVIENT HOLDINGS",
   "group": "Financials",
   "weight_percent": 0.01,
-  "holding_price": 5.34,
-  "price_date": "2026-12-08",
+  "holding_price": 5.42,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-08"
+  "refresh_error": "No supported annual facts by 2026-12-11"
 }

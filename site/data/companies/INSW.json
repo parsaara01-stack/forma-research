@@ -3,9 +3,9 @@
   "source_ticker": "INSW",
   "name": "INTERNATIONAL SEAWAYS",
   "group": "Energy",
-  "weight_percent": 0.16,
-  "holding_price": 109.95,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.15,
+  "holding_price": 104.77,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001679049.json",
     "sha256": "9bcef9d02c667c91e791da84a126cd82fdfb1be4301272d5854a4a4a8c814f9f",
-    "retrieved_at": "2026-12-08T19:39:13.957456+00:00",
+    "retrieved_at": "2026-12-11T00:25:52.054475+00:00",
     "raw_path": "data/raw/9bcef9d02c667c91e791da84a126cd82fdfb1be4301272d5854a4a4a8c814f9f.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926020113/0001104659-26-020113-index.html",

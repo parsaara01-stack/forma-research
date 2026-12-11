@@ -4,8 +4,8 @@
   "name": "KENNAMETAL",
   "group": "Industrials",
   "weight_percent": 0.06,
-  "holding_price": 21.79,
-  "price_date": "2026-12-08",
+  "holding_price": 23.43,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055242.json",
     "sha256": "510e045250a8b9a71d7554125958f68e6732a9c6e55e41180c892af1be44e952",
-    "retrieved_at": "2026-12-08T19:41:05.306284+00:00",
+    "retrieved_at": "2026-12-11T00:27:28.555099+00:00",
     "raw_path": "data/raw/510e045250a8b9a71d7554125958f68e6732a9c6e55e41180c892af1be44e952.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/55242/000162828026056143/0001628280-26-056143-index.html",

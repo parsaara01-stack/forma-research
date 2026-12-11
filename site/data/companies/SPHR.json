@@ -4,8 +4,8 @@
   "name": "SPHERE ENTERTAINMENT CLASS A",
   "group": "Communication",
   "weight_percent": 0.14,
-  "holding_price": 139.36,
-  "price_date": "2026-12-08",
+  "holding_price": 141.39,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -307,11 +307,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001795250.json",
     "sha256": "d3730b83bf94eb909c89bc857ff0c65f391b3219c15f0f773c730613e954a459",
-    "retrieved_at": "2026-12-08T19:39:30.490715+00:00",
+    "retrieved_at": "2026-12-11T00:26:02.307709+00:00",
     "raw_path": "data/raw/d3730b83bf94eb909c89bc857ff0c65f391b3219c15f0f773c730613e954a459.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1795250/000162828026007760/0001628280-26-007760-index.html",

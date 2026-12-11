@@ -4,8 +4,8 @@
   "name": "UNITED BANKSHARES",
   "group": "Financials",
   "weight_percent": 0.2,
-  "holding_price": 43.92,
-  "price_date": "2026-12-08",
+  "holding_price": 43.54,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {
@@ -247,11 +247,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000729986.json",
     "sha256": "270466e49d286207f4244ddbef5d9701c2bb36d7002cca3a522499ace1bd17f1",
-    "retrieved_at": "2026-12-08T19:38:54.845409+00:00",
+    "retrieved_at": "2026-12-11T00:25:29.951635+00:00",
     "raw_path": "data/raw/270466e49d286207f4244ddbef5d9701c2bb36d7002cca3a522499ace1bd17f1.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/729986/000119312526081470/0001193125-26-081470-index.html",

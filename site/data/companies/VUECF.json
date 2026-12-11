@@ -5,10 +5,10 @@
   "group": "Energy",
   "weight_percent": 0.0,
   "holding_price": 0.14,
-  "price_date": "2026-12-08",
+  "price_date": "2026-12-09",
   "exchange": "Non-Nms Quotation Service (Nnqs)",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-08"
+  "refresh_error": "No supported annual facts by 2026-12-11"
 }

@@ -4,8 +4,8 @@
   "name": "INDEPENDENT BANK CORP",
   "group": "Financials",
   "weight_percent": 0.02,
-  "holding_price": 33.97,
-  "price_date": "2026-12-08",
+  "holding_price": 33.86,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -187,11 +187,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000039311.json",
     "sha256": "d4e944ab2843c019d9ad8d875fb8b06eb24450cc3839c3810863d94f4398ff3c",
-    "retrieved_at": "2026-12-08T19:43:28.321341+00:00",
+    "retrieved_at": "2026-12-11T00:32:07.120103+00:00",
     "raw_path": "data/raw/d4e944ab2843c019d9ad8d875fb8b06eb24450cc3839c3810863d94f4398ff3c.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/39311/000003931126000009/0000039311-26-000009-index.html",

@@ -4,8 +4,8 @@
   "name": "PERMA PIPE INTERNATIONAL HOLDINGS",
   "group": "Industrials",
   "weight_percent": 0.01,
-  "holding_price": 26.31,
-  "price_date": "2026-12-08",
+  "holding_price": 33.11,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -307,12 +307,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000914122.json",
-    "sha256": "a4d7be2b779deb94ec05e250a3c99a9f2ffc6e07d6b48b56fe8ee1e80dad160e",
-    "retrieved_at": "2026-12-08T19:45:58.403734+00:00",
-    "raw_path": "data/raw/a4d7be2b779deb94ec05e250a3c99a9f2ffc6e07d6b48b56fe8ee1e80dad160e.json.gz"
+    "sha256": "5015649e25db2d1e7f84c433e496bb04f0e6cf72b8e72386aaad4b9c32c5f848",
+    "retrieved_at": "2026-12-11T00:34:08.904938+00:00",
+    "raw_path": "data/raw/5015649e25db2d1e7f84c433e496bb04f0e6cf72b8e72386aaad4b9c32c5f848.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926012499/0001437749-26-012499-index.html",
   "earnings": {

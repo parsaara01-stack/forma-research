@@ -3,9 +3,9 @@
   "source_ticker": "PRGS",
   "name": "PROGRESS SOFTWARE CORP",
   "group": "Information Technology",
-  "weight_percent": 0.06,
-  "holding_price": 38.85,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.05,
+  "holding_price": 37.88,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -247,11 +247,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000876167.json",
     "sha256": "331b0c86fb311bf5f4fcceceac19e8cac2cc5b03b64882ae3b2ed3ca912ce1e6",
-    "retrieved_at": "2026-12-08T19:41:11.418661+00:00",
+    "retrieved_at": "2026-12-11T00:27:43.988435+00:00",
     "raw_path": "data/raw/331b0c86fb311bf5f4fcceceac19e8cac2cc5b03b64882ae3b2ed3ca912ce1e6.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000008/0000876167-26-000008-index.html",

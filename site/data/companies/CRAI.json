@@ -4,8 +4,8 @@
   "name": "CRA INTERNATIONAL INC",
   "group": "Industrials",
   "weight_percent": 0.05,
-  "holding_price": 236.45,
-  "price_date": "2026-12-08",
+  "holding_price": 234.19,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001053706.json",
     "sha256": "35b9e57566c6051446514beafca0f779558abf7ebc986e758cdb482a4c8c5647",
-    "retrieved_at": "2026-12-08T19:41:21.106451+00:00",
+    "retrieved_at": "2026-12-11T00:27:53.586407+00:00",
     "raw_path": "data/raw/35b9e57566c6051446514beafca0f779558abf7ebc986e758cdb482a4c8c5647.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1053706/000105370626000006/0001053706-26-000006-index.html",

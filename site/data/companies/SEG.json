@@ -3,9 +3,9 @@
   "source_ticker": "SEG",
   "name": "SEAPORT ENTERTAINMENT GROUP INC",
   "group": "Real Estate",
-  "weight_percent": 0.0,
-  "holding_price": 18.97,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.01,
+  "holding_price": 19.33,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -175,11 +175,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002009684.json",
     "sha256": "8c8155742eba7abcda21411068641e5a76ea12e02f4c29a1bd66b322f31130b5",
-    "retrieved_at": "2026-12-08T19:46:31.546619+00:00",
+    "retrieved_at": "2026-12-11T00:34:57.445902+00:00",
     "raw_path": "data/raw/8c8155742eba7abcda21411068641e5a76ea12e02f4c29a1bd66b322f31130b5.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/2009684/000110465926023561/0001104659-26-023561-index.html",

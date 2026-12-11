@@ -3,9 +3,9 @@
   "source_ticker": "CEVA",
   "name": "CEVA",
   "group": "Information Technology",
-  "weight_percent": 0.02,
-  "holding_price": 24.76,
-  "price_date": "2026-12-08",
+  "weight_percent": 0.03,
+  "holding_price": 26.13,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001173489.json",
     "sha256": "250950bf0c8c8aced4e3e95c296cf7544f60fb5988350d6a6d2dbfc6da1ba9f0",
-    "retrieved_at": "2026-12-08T19:43:27.662892+00:00",
+    "retrieved_at": "2026-12-11T00:31:57.212308+00:00",
     "raw_path": "data/raw/250950bf0c8c8aced4e3e95c296cf7544f60fb5988350d6a6d2dbfc6da1ba9f0.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1173489/000143774926006091/0001437749-26-006091-index.html",

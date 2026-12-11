@@ -4,8 +4,8 @@
   "name": "NANO NUCLEAR ENERGY",
   "group": "Industrials",
   "weight_percent": 0.01,
-  "holding_price": 7.67,
-  "price_date": "2026-12-08",
+  "holding_price": 7.68,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001923891.json",
     "sha256": "fbd41e7a578f16734d0fe0cfc2c88ee2fc201c5feb7cd96a3fb46e1bcb7217c9",
-    "retrieved_at": "2026-12-08T19:44:49.619401+00:00",
+    "retrieved_at": "2026-12-11T00:33:27.314849+00:00",
     "raw_path": "data/raw/fbd41e7a578f16734d0fe0cfc2c88ee2fc201c5feb7cd96a3fb46e1bcb7217c9.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/0001493152-26-054644-index.html",

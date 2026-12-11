@@ -4,8 +4,8 @@
   "name": "LIBERTY LATIN AMERICA CLASS A",
   "group": "Communication",
   "weight_percent": 0.01,
-  "holding_price": 10.23,
-  "price_date": "2026-12-08",
+  "holding_price": 10.39,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001712184.json",
     "sha256": "62f57930dd6001b653a6f602da4143478015b61a227e51b19d983012779c98c0",
-    "retrieved_at": "2026-12-08T19:41:47.546818+00:00",
+    "retrieved_at": "2026-12-11T00:28:13.248142+00:00",
     "raw_path": "data/raw/62f57930dd6001b653a6f602da4143478015b61a227e51b19d983012779c98c0.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000023/0001712184-26-000023-index.html",

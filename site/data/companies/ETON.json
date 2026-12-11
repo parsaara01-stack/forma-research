@@ -4,8 +4,8 @@
   "name": "ETON PHARMACEUTICALS INC",
   "group": "Health Care",
   "weight_percent": 0.06,
-  "holding_price": 61.61,
-  "price_date": "2026-12-08",
+  "holding_price": 62.86,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001710340.json",
     "sha256": "0173dc459aa8dd4764119587fa8e2cc0badb658b4142654d5391688eb1b8b6c2",
-    "retrieved_at": "2026-12-08T19:41:08.471236+00:00",
+    "retrieved_at": "2026-12-11T00:27:36.258610+00:00",
     "raw_path": "data/raw/0173dc459aa8dd4764119587fa8e2cc0badb658b4142654d5391688eb1b8b6c2.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009059/0001437749-26-009059-index.html",

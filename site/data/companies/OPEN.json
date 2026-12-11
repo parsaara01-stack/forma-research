@@ -4,8 +4,8 @@
   "name": "OPENDOOR TECHNOLOGIES CLASS A",
   "group": "Real Estate",
   "weight_percent": 0.04,
-  "holding_price": 1.07,
-  "price_date": "2026-12-08",
+  "holding_price": 1.17,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -235,11 +235,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001801169.json",
     "sha256": "377d5750c2d9ff7ab71625ce1744c5c100941095118cca1d07f5f52ea15b2c29",
-    "retrieved_at": "2026-12-08T19:42:13.127949+00:00",
+    "retrieved_at": "2026-12-11T00:28:29.501221+00:00",
     "raw_path": "data/raw/377d5750c2d9ff7ab71625ce1744c5c100941095118cca1d07f5f52ea15b2c29.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1801169/000180116926000010/0001801169-26-000010-index.html",

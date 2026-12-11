@@ -4,11 +4,11 @@
   "name": "YESWAY INC CLASS A",
   "group": "Consumer Staples",
   "weight_percent": 0.01,
-  "holding_price": 23.0,
-  "price_date": "2026-12-08",
+  "holding_price": 22.28,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {},
   "metrics": {},
   "observation_status": "missing",
-  "refresh_error": "No supported annual facts by 2026-12-08"
+  "refresh_error": "No supported annual facts by 2026-12-11"
 }

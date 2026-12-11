@@ -4,8 +4,8 @@
   "name": "ALPHA METALLURGICAL RESOURCE",
   "group": "Materials",
   "weight_percent": 0.05,
-  "holding_price": 131.57,
-  "price_date": "2026-12-08",
+  "holding_price": 136.99,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -211,11 +211,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001704715.json",
     "sha256": "34607050cfb4bf158d626e2b7e899211f1f7536dece8f48de029dec13dc96437",
-    "retrieved_at": "2026-12-08T19:41:26.466212+00:00",
+    "retrieved_at": "2026-12-11T00:27:55.196586+00:00",
     "raw_path": "data/raw/34607050cfb4bf158d626e2b7e899211f1f7536dece8f48de029dec13dc96437.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000010/0001704715-26-000010-index.html",

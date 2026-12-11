@@ -4,8 +4,8 @@
   "name": "UNIVERSAL TECHNICAL INSTITUTE",
   "group": "Consumer Discretionary",
   "weight_percent": 0.04,
-  "holding_price": 21.39,
-  "price_date": "2026-12-08",
+  "holding_price": 21.55,
+  "price_date": "2026-12-09",
   "exchange": "NYSE",
   "facts": {
     "revenue": {
@@ -319,11 +319,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001261654.json",
     "sha256": "ae65f186a54650289e16b8c04a7b85b8d1d9b4fa432827f48d6795895468bcb0",
-    "retrieved_at": "2026-12-08T19:42:22.379929+00:00",
+    "retrieved_at": "2026-12-11T00:28:36.735414+00:00",
     "raw_path": "data/raw/ae65f186a54650289e16b8c04a7b85b8d1d9b4fa432827f48d6795895468bcb0.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1261654/000126165426000024/0001261654-26-000024-index.html",

@@ -4,8 +4,8 @@
   "name": "LIFESTANCE HEALTH GROUP",
   "group": "Health Care",
   "weight_percent": 0.17,
-  "holding_price": 14.71,
-  "price_date": "2026-12-08",
+  "holding_price": 14.58,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -259,11 +259,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001845257.json",
     "sha256": "2a6ddffc1b4a8b7573687a126217fc04dcbf5f7bc6d25039e478c0d876b99f63",
-    "retrieved_at": "2026-12-08T19:39:10.155794+00:00",
+    "retrieved_at": "2026-12-11T00:25:42.431247+00:00",
     "raw_path": "data/raw/2a6ddffc1b4a8b7573687a126217fc04dcbf5f7bc6d25039e478c0d876b99f63.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1845257/000119312526071462/0001193125-26-071462-index.html",

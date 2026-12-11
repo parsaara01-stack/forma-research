@@ -4,8 +4,8 @@
   "name": "GEMINI SPACE STATION INC CLASS A",
   "group": "Financials",
   "weight_percent": 0.0,
-  "holding_price": 1.41,
-  "price_date": "2026-12-08",
+  "holding_price": 1.42,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002055592.json",
     "sha256": "74fbf5452339bd38df2a72f19d7a9aa44ee0b07009a68c3081bdc4bfcd26e0b9",
-    "retrieved_at": "2026-12-08T19:47:09.613871+00:00",
+    "retrieved_at": "2026-12-11T00:35:41.725332+00:00",
     "raw_path": "data/raw/74fbf5452339bd38df2a72f19d7a9aa44ee0b07009a68c3081bdc4bfcd26e0b9.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/2055592/000205559226000026/0002055592-26-000026-index.html",

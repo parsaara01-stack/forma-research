@@ -4,8 +4,8 @@
   "name": "CELLDEX THERAPEUTICS",
   "group": "Health Care",
   "weight_percent": 0.08,
-  "holding_price": 27.94,
-  "price_date": "2026-12-08",
+  "holding_price": 28.12,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,12 +223,12 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000744218.json",
-    "sha256": "3de13ddf880dc971e9f4e1d433678d3b0875b806179faae6e54a930ba01ff2be",
-    "retrieved_at": "2026-12-08T19:40:31.671566+00:00",
-    "raw_path": "data/raw/3de13ddf880dc971e9f4e1d433678d3b0875b806179faae6e54a930ba01ff2be.json.gz"
+    "sha256": "b017af05ceba3ae6187d78e2a7631b6913b58750587bda7e75e7ae8094e47c7e",
+    "retrieved_at": "2026-12-11T00:27:06.033352+00:00",
+    "raw_path": "data/raw/b017af05ceba3ae6187d78e2a7631b6913b58750587bda7e75e7ae8094e47c7e.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/744218/000110465926019652/0001104659-26-019652-index.html",
   "earnings": {

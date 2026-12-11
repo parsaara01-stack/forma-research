@@ -4,8 +4,8 @@
   "name": "REPUBLIC AIRWAYS HOLDINGS",
   "group": "Industrials",
   "weight_percent": 0.01,
-  "holding_price": 20.42,
-  "price_date": "2026-12-08",
+  "holding_price": 20.82,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -295,11 +295,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000810332.json",
     "sha256": "8d98476f8f9a30d52ded5b8732289ff3d4592e9118e49a21fcea9ab2b61f2d9e",
-    "retrieved_at": "2026-12-08T19:45:17.222436+00:00",
+    "retrieved_at": "2026-12-11T00:33:52.110906+00:00",
     "raw_path": "data/raw/8d98476f8f9a30d52ded5b8732289ff3d4592e9118e49a21fcea9ab2b61f2d9e.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/810332/000162828026019614/0001628280-26-019614-index.html",

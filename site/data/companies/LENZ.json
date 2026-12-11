@@ -4,8 +4,8 @@
   "name": "LENZ THERAPEUTICS",
   "group": "Health Care",
   "weight_percent": 0.0,
-  "holding_price": 2.56,
-  "price_date": "2026-12-08",
+  "holding_price": 2.67,
+  "price_date": "2026-12-09",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {
@@ -223,11 +223,11 @@
       "Maintenance versus expansion capex"
     ]
   },
-  "observation_cutoff": "2026-12-08",
+  "observation_cutoff": "2026-12-11",
   "source_document": {
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001815776.json",
     "sha256": "7962e73e60f8040f4f68fd1dfd4cedf7419a41283c0860146230f6f77dca5666",
-    "retrieved_at": "2026-12-08T19:47:16.824008+00:00",
+    "retrieved_at": "2026-12-11T00:35:45.002911+00:00",
     "raw_path": "data/raw/7962e73e60f8040f4f68fd1dfd4cedf7419a41283c0860146230f6f77dca5666.json.gz"
   },
   "primary_filing_url": "https://www.sec.gov/Archives/edgar/data/1815776/000181577626000011/0001815776-26-000011-index.html",
