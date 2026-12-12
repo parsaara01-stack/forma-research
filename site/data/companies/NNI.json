@@ -4,8 +4,8 @@
   "name": "NELNET CLASS A",
   "group": "Financials",
   "weight_percent": 0.06,
-  "holding_price": 119.12,
-  "price_date": "2026-12-09",
+  "holding_price": 115.51,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "net_income": {

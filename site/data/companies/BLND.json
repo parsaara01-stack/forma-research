@@ -3,9 +3,9 @@
   "source_ticker": "BLND",
   "name": "BLEND LABS CLASS A",
   "group": "Information Technology",
-  "weight_percent": 0.01,
-  "holding_price": 0.76,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.0,
+  "holding_price": 0.73,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

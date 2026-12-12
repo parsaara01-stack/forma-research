@@ -3,9 +3,9 @@
   "source_ticker": "SNFCA",
   "name": "SECURITY NATIONAL FINANCIAL CORP C",
   "group": "Financials",
-  "weight_percent": 0.0,
-  "holding_price": 9.14,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.01,
+  "holding_price": 9.09,
+  "price_date": "2026-12-10",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

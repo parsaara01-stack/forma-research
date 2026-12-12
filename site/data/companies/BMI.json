@@ -3,9 +3,9 @@
   "source_ticker": "BMI",
   "name": "BADGER METER",
   "group": "Information Technology",
-  "weight_percent": 0.17,
-  "holding_price": 163.93,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.16,
+  "holding_price": 155.0,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

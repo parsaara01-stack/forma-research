@@ -3,9 +3,9 @@
   "source_ticker": "BKV",
   "name": "BKV",
   "group": "Energy",
-  "weight_percent": 0.02,
-  "holding_price": 11.51,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.01,
+  "holding_price": 10.99,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

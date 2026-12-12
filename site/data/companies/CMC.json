@@ -3,9 +3,9 @@
   "source_ticker": "CMC",
   "name": "COMMERCIAL METALS",
   "group": "Materials",
-  "weight_percent": 0.23,
-  "holding_price": 59.91,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.22,
+  "holding_price": 55.77,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

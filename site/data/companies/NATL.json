@@ -4,8 +4,8 @@
   "name": "NCR ATLEOS",
   "group": "Financials",
   "weight_percent": 0.13,
-  "holding_price": 49.8,
-  "price_date": "2026-12-09",
+  "holding_price": 49.32,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

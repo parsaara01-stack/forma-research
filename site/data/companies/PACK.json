@@ -3,9 +3,9 @@
   "source_ticker": "PACK",
   "name": "RANPAK HOLDINGS CLASS A",
   "group": "Materials",
-  "weight_percent": 0.01,
-  "holding_price": 2.97,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.0,
+  "holding_price": 2.79,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

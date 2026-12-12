@@ -4,8 +4,8 @@
   "name": "CNX RESOURCES",
   "group": "Energy",
   "weight_percent": 0.18,
-  "holding_price": 35.97,
-  "price_date": "2026-12-09",
+  "holding_price": 35.1,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

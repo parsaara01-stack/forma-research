@@ -3,9 +3,9 @@
   "source_ticker": "PIPR",
   "name": "PIPER SANDLER COMPANIES",
   "group": "Financials",
-  "weight_percent": 0.15,
-  "holding_price": 59.35,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.14,
+  "holding_price": 56.95,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

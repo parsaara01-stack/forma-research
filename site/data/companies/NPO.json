@@ -3,9 +3,9 @@
   "source_ticker": "NPO",
   "name": "ENPRO",
   "group": "Industrials",
-  "weight_percent": 0.21,
-  "holding_price": 275.89,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.2,
+  "holding_price": 262.69,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

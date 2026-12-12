@@ -3,9 +3,9 @@
   "source_ticker": "OGS",
   "name": "ONE GAS",
   "group": "Utilities",
-  "weight_percent": 0.19,
-  "holding_price": 85.69,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.2,
+  "holding_price": 85.41,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "operating_income": {

@@ -3,9 +3,9 @@
   "source_ticker": "EFSC",
   "name": "ENTERPRISE FINANCIAL SERVICES CORP",
   "group": "Financials",
-  "weight_percent": 0.07,
-  "holding_price": 55.0,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.08,
+  "holding_price": 54.55,
+  "price_date": "2026-12-10",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

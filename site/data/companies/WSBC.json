@@ -3,9 +3,9 @@
   "source_ticker": "WSBC",
   "name": "WESBANCO",
   "group": "Financials",
-  "weight_percent": 0.11,
-  "holding_price": 33.96,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.12,
+  "holding_price": 33.16,
+  "price_date": "2026-12-10",
   "exchange": "NASDAQ",
   "facts": {
     "net_income": {

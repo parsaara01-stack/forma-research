@@ -3,9 +3,9 @@
   "source_ticker": "BLBD",
   "name": "BLUE BIRD",
   "group": "Industrials",
-  "weight_percent": 0.05,
-  "holding_price": 43.36,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.04,
+  "holding_price": 39.72,
+  "price_date": "2026-12-10",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

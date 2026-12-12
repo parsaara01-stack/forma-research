@@ -3,9 +3,9 @@
   "source_ticker": "HQY",
   "name": "HEALTHEQUITY",
   "group": "Health Care",
-  "weight_percent": 0.29,
-  "holding_price": 99.92,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.3,
+  "holding_price": 99.39,
+  "price_date": "2026-12-10",
   "exchange": "NASDAQ",
   "facts": {
     "revenue": {

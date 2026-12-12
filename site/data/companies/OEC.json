@@ -3,9 +3,9 @@
   "source_ticker": "OEC",
   "name": "ORION SA",
   "group": "Materials",
-  "weight_percent": 0.01,
-  "holding_price": 2.68,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.0,
+  "holding_price": 2.48,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

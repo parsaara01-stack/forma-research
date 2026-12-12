@@ -3,9 +3,9 @@
   "source_ticker": "CTRE",
   "name": "CARETRUST REIT",
   "group": "Real Estate",
-  "weight_percent": 0.32,
-  "holding_price": 38.51,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.33,
+  "holding_price": 38.4,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

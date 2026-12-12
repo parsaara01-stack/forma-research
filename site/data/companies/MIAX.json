@@ -3,9 +3,9 @@
   "source_ticker": "MIAX",
   "name": "MIAMI INTERNATIONAL HOLDINGS",
   "group": "Financials",
-  "weight_percent": 0.11,
-  "holding_price": 38.79,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.1,
+  "holding_price": 37.15,
+  "price_date": "2026-12-10",
   "exchange": "NYSE",
   "facts": {
     "revenue": {

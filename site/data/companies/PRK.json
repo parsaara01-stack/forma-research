@@ -3,9 +3,9 @@
   "source_ticker": "PRK",
   "name": "PARK NATIONAL CORP",
   "group": "Financials",
-  "weight_percent": 0.09,
-  "holding_price": 161.46,
-  "price_date": "2026-12-09",
+  "weight_percent": 0.1,
+  "holding_price": 158.59,
+  "price_date": "2026-12-10",
   "exchange": "Nyse Mkt Llc",
   "facts": {
     "revenue": {
